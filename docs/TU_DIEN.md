@@ -29,3 +29,5 @@
 | gia_bat_thuong ★ | Giá ngoài ngưỡng IQR. Chỉ dùng rà soát. |
 | km_bat_thuong ★ | Km quan sát ngoài ngưỡng IQR. |
 | cho_ngoi_hiem ★ | Số chỗ có tần suất dưới 2% trong dòng xe có ít nhất 20 tin. |
+
+Các bảng rà soát bổ sung ở notebook 01 không thêm cột vào CSV dùng chung. `01_ra_soat_bo_sung.csv` ghi nghi vấn km quan sát dưới 100 hoặc dòng Khác; `01_nguong_ra_soat.csv` có cả ngưỡng IQR chung và theo dòng đủ 20 quan sát hợp lệ. Các bảng này không xác nhận bản ghi sai và không tự làm giảm số tin. `01_vai_tro_bien.csv` phân biệt 14 ứng viên với 8 biến M6 hiện dùng; `co_dang_kiem` chỉ là ứng viên có điều kiện, cần xác minh ý nghĩa trước khi sử dụng và diễn giải.

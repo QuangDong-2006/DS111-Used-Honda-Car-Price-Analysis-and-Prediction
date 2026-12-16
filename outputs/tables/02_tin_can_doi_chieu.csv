@@ -1,0 +1,18 @@
+﻿dong_csv,model,year,price,km_driven,seats,gia_bat_thuong,km_bat_thuong,cho_ngoi_hiem,ly_do
+131,City,2018,290.0,387000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+181,City,2021,370.0,72000.0,7,False,False,True,"Số chỗ hiếm trong dòng (n dòng ≥20, tỷ trọng <2%)"
+367,CR-V,2025,1158.0,9100.0,7,True,False,False,Giá ngoài ngưỡng IQR chung
+370,Civic,2008,180.0,236000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+371,Civic,2007,189.0,234567.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+412,City,2016,259.0,200000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+434,CR-V,2024,1125.0,53000.0,7,True,False,False,Giá ngoài ngưỡng IQR chung
+462,City,2018,278.0,300000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+487,City,2016,265.0,220000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+531,Accord,2007,170.0,240000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+556,CR-V,2010,215.0,330000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+582,Civic,2021,535.0,,4,False,False,True,"Số chỗ hiếm trong dòng (n dòng ≥20, tỷ trọng <2%)"
+660,Civic,2019,460.0,210000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+664,Civic,2008,249.0,269559.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+678,City,2019,330.0,240000.0,5,False,True,False,Km ngoài ngưỡng IQR chung
+707,City,2018,260.0,250000.0,7,False,True,True,"Km ngoài ngưỡng IQR chung; Số chỗ hiếm trong dòng (n dòng ≥20, tỷ trọng <2%)"
+718,CR-V,2026,1205.0,10000.0,7,True,False,False,Giá ngoài ngưỡng IQR chung

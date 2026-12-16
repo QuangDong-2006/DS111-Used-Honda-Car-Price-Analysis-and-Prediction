@@ -1,0 +1,12 @@
+﻿kiem_tra,dat
+Đầu vào hiện tại không có ô NaN,True
+Các cột số đọc được và hữu hạn,True
+Không có nhãn rỗng hoặc khoảng trắng đầu/cuối,True
+Tình trạng thuộc hai nhãn dự kiến,True
+Người bán thuộc hai nhãn dự kiến,True
+Hai cờ gốc chỉ có 0/1,True
+Giá dương và km có cờ quan sát không âm,True
+"Năm, tuổi và số chỗ là số nguyên",True
+Số chỗ dương; tuổi không âm,True
+Tuổi khớp mốc cố định 2026,True
+log_price khớp log tự nhiên của giá đồng đã làm tròn,True

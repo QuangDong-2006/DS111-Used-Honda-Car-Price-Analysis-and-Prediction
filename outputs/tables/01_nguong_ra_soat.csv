@@ -1,0 +1,15 @@
+﻿bien,don_vi,pham_vi,so_quan_sat,Q1,Q3,nguong_thap,nguong_cao,so_tin_ngoai_nguong
+price,Triệu đồng,Toàn mẫu,649,319.0,630.0,-147.5,1096.5,3
+price,Triệu đồng,BR-V,25,547.0,590.0,482.5,654.5,2
+price,Triệu đồng,Brio,27,298.5,338.5,238.5,398.5,0
+price,Triệu đồng,CR-V,175,455.0,787.0,-43.0,1285.0,0
+price,Triệu đồng,City,165,290.0,420.0,95.0,615.0,0
+price,Triệu đồng,Civic,165,280.0,599.0,-198.5,1077.5,0
+price,Triệu đồng,HR-V,59,570.0,684.0,399.0,855.0,2
+km_driven,Km,Toàn mẫu,614,38000.0,100000.0,-55000.0,193000.0,12
+km_driven,Km,BR-V,20,11750.0,44216.75,-36950.125,92916.875,1
+km_driven,Km,Brio,25,20000.0,60000.0,-40000.0,120000.0,1
+km_driven,Km,CR-V,170,44250.0,100000.0,-39375.0,183625.0,2
+km_driven,Km,City,154,37250.0,97500.0,-53125.0,187875.0,6
+km_driven,Km,Civic,160,52000.0,110000.0,-35000.0,197000.0,4
+km_driven,Km,HR-V,53,21995.0,60000.0,-35012.5,117007.5,0

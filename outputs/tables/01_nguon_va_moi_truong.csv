@@ -1,0 +1,17 @@
+﻿hang_muc,gia_tri
+Đầu vào trong dự án,data/raw/data_clean.csv
+Tên tệp được bàn giao,data_clean (1).csv
+Trạng thái khi nhận,Đã qua tiền xử lý; chưa có lịch sử xử lý đầy đủ
+"Nguồn, ngày thu thập, cách nhận diện Honda",Chưa xác minh
+"Giá, km_thieu, co_dang_kiem",Ý nghĩa đang dùng là giả định cần đối chiếu nguồn
+Đơn vị quan sát,"Một tin theo giả định làm việc, chưa xác nhận một xe duy nhất"
+Mốc tính tuổi,2026
+Seed dùng khi cần ngẫu nhiên,111
+SHA256 byte thực tế,8fd115f66554df0e8280e9228e94e320ada1693fb7f56a5943521d872f0cccaa
+SHA256 nội dung với xuống dòng LF,4c02e06429b08a84ddd9ea901e845add387a8a6639f38f5052a6c88d653e11fa
+Python,3.12.14
+numpy,2.3.5
+pandas,2.2.3
+scipy,1.17.0
+matplotlib,3.10.8
+scikit-learn,1.8.0

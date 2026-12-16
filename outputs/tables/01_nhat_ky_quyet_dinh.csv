@@ -1,0 +1,13 @@
+﻿viec_da_lam,bang_chung,quyet_dinh,ly_do,so_tin_truoc,so_tin_sau,so_tin_tac_dong
+Kiểm tra nguồn và cấu trúc,717 dòng × 18 cột; nguồn thu thập chưa xác minh,"Giữ bản đầu vào; kiểm tra hash, kiểu, nhãn và quan hệ giữa cột",Phân biệt dữ liệu nhận được với dữ liệu thu thập nguyên thủy; phát hiện sai lệch trước khi biến đổi,717,717,0
+Chọn mẫu xe cũ,60 tin có condition = Mới,"Chỉ giữ Đã sử dụng, không loại theo tuổi 0",Khớp câu hỏi nghiên cứu; xe sản xuất trong năm vẫn có thể đã qua sử dụng,717,657,60
+Khử dòng trùng,"8 dòng lặp trong mẫu xe cũ; trung vị 472,0 → 470,0 triệu",Giữ lần đầu của nhóm trùng 18 cột gốc; lưu dòng giữ/loại và tác động theo nhóm,Giảm đếm lặp theo giả định làm việc và vẫn có thể truy vết; chưa xác nhận số xe duy nhất,657,649,8
+Khôi phục thiếu km,35 tin có km_thieu = 1 dù đầu vào vẫn ghi số km,"Sao lưu vào km_trong_tep, đặt km_driven thành NaN và giữ cờ",Không coi số km chưa rõ nguồn điền là quan sát thật hoặc biến thành xe chạy 0 km,649,649,35
+Giữ nhãn chưa biết,variant: 226; origin: 236; color: 32,"Giữ Không rõ riêng, không điền nhãn phổ biến trên toàn mẫu",Thể hiện lượng thông tin thiếu và tránh tăng giả tạo tần suất của một nhóm,649,649,400
+Thống nhất đơn vị,Giá gốc theo đồng; quãng đường theo km,Tạo price theo triệu đồng và km_10k theo 10.000 km; giữ cột gốc,Dễ đọc kết quả và kiểm tra ngược; phân biệt đổi đơn vị với chuẩn hóa học từ mẫu,649,649,649
+Rà soát bất thường chính,"3 cờ giá, 12 cờ km, 3 cờ số chỗ; 17 tin duy nhất","Gắn cờ, giữ tin; bổ sung IQR theo dòng để đọc bối cảnh",Giá trị hiếm hoặc vượt ngưỡng chưa phải lỗi; xóa có thể làm sai cơ cấu xe,649,649,17
+Rà soát bổ sung,2 tin km dưới 100; 1 tin dòng Khác,"Xuất danh sách đối chiếu riêng, không tự sửa đơn vị/cấu hình/dòng xe",Kiểm tra tính hợp lý mà không biến nghi vấn thành dữ kiện đã được xác nhận,649,649,3
+Kiểm tra độ nhạy,5 kịch bản; 25 nhóm người bán chung,"So sánh cỡ mẫu, trung vị, tương quan và chênh lệch người bán trên các bản sao",Đo mức phụ thuộc của kết quả vào xử lý trùng và các tin cần đối chiếu,649,649,0
+Phân biệt phạm vi mẫu,649 tin xe cũ; 614 có km; 398 tin trong 26 nhóm so sánh,Xuất bảng phạm vi riêng; không giới hạn mọi phân tích vào mẫu so sánh người bán,Mỗi câu hỏi có điều kiện quan sát khác nhau; tránh dùng sai mẫu số,649,649,0
+Phân vai biến,14 ứng viên; M6 hiện thử 8 biến,"Tách y, biến truy vết, biến tiết lộ giá và ứng viên X; hoãn học phép biến đổi tới tập huấn luyện",Tránh rò rỉ giá và thông tin của phần đánh giá; không đồng nhất ứng viên với biến đã xác minh,649,649,0
+Xuất và kiểm tra lại,"649 dòng × 25 cột, giữ nguyên nội dung so với bản trước","Đọc lại CSV, đối chiếu giá trị/đơn vị/truy vết/cờ và kiểm tra tệp đầu vào không đổi",Bảo đảm EDA và dự báo dùng cùng dữ liệu có thể tái lập,649,649,0

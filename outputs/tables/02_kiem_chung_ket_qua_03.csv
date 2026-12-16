@@ -1,0 +1,16 @@
+﻿kiem_tra,dat
+"Đủ bốn bảng kết quả, dự đoán, bộ chia và môi trường 03",True
+"Notebook 03 có đầu ra, đã chạy đủ theo thứ tự và không có lỗi",True
+Danh sách tám đầu vào 03 khớp thiết kế dự án,True
+M4/M5/M6 vẫn so sánh đúng các nhóm biến dự kiến,True
+Mã dòng của dự đoán và bộ chia khớp toàn bộ mẫu EDA theo thứ tự,True
+Mọi cột đầu vào được lưu trong bảng dự đoán khớp dữ liệu hiện tại,True
+Mã nhóm từ tám đầu vào khớp bộ chia đã lưu,True
+Năm phần không tách các bản ghi trùng toàn bộ đầu vào sang hai bên,True
+Môi trường thư viện tính toán khớp bản đã lưu,True
+Bảng bảy mô hình có đủ M4/M5/M6 và các chỉ số hữu hạn,True
+"RMSE, MSE và R² nhất quán trên cùng mục tiêu",True
+"Phần dư, sai số và bốn chỉ số winner khớp dự đoán ngoài mẫu đã lưu",True
+Độ lệch chuẩn MAE winner khớp năm phần đã lưu,True
+MAE baseline trung vị khớp đúng bộ chia đã lưu,True
+Bảy hàng chỉ số CSV khớp bảng kết quả đã in trong notebook 03,True

@@ -34,9 +34,11 @@ Trên macOS hoặc Linux, tạo môi trường bằng `python3.12 -m venv .venv`
 
 Trong JupyterLab, chọn kernel Python của môi trường vừa tạo và **Restart Kernel and Run All Cells** cho từng notebook. Nếu chạy lại từ đầu, làm theo thứ tự sau.
 
-1. [01_Xu_ly_du_lieu.ipynb](notebooks/01_Xu_ly_du_lieu.ipynb) đọc 717 dòng và tạo lại `data/processed/Honda_xe_cu.csv`.
-2. [02_EDA.ipynb](notebooks/02_EDA.ipynb) mô tả giá và so sánh hai nhóm người bán. Đọc thêm CSV đầu vào khi kiểm tra ảnh hưởng của dòng trùng.
+1. [01_Xu_ly_du_lieu.ipynb](notebooks/01_Xu_ly_du_lieu.ipynb) kiểm tra nguồn, cấu trúc, thiếu dữ liệu, dòng trùng, bất thường và độ nhạy; đọc 717 dòng và tạo lại `data/processed/Honda_xe_cu.csv` gồm 649 tin. Cuối notebook có tổng kết việc đã làm, bằng chứng và lý do; nhật ký được lưu ở `outputs/tables/01_nhat_ky_quyet_dinh.csv`.
+2. [02_EDA.ipynb](notebooks/02_EDA.ipynb) có đúng 10 phần: chất lượng, mô tả, giá theo tuổi/km/dòng, so sánh người bán cùng dòng × năm với bootstrap, độ nhạy và định hướng dự báo. Mẫu mô tả 649 tin, có km 614 tin, so sánh người bán 398 tin thuộc 26 nhóm được tính riêng. Chỉ đọc kết quả 03 để đối chiếu, không huấn luyện mô hình trong EDA. Đọc thêm CSV đầu vào riêng khi kiểm tra ảnh hưởng dòng trùng.
 3. [03_Du_doan_gia.ipynb](notebooks/03_Du_doan_gia.ipynb) đánh giá bảy mô hình thử nghiệm và minh họa một tin City 2021.
 4. Lưu notebook rồi chạy lại `scripts/check_project.py` bằng Python trong môi trường trên. Script dùng các mốc của phiên bản dữ liệu hiện tại.
 
 Mỗi lần chạy sẽ ghi lại các tệp kết quả cùng tên. Hãy sửa mã nguồn trong notebook nếu muốn thay đổi kết quả. Gói ZIP dùng để chuyển dự án sang máy cá nhân. Khi nộp bài, xem hướng dẫn nộp riêng từng tệp trong mẫu Word.
+
+Kiểm tra hash đầu vào trong notebook 01 và script cho phép khác biệt xuống dòng CRLF/LF khi chuyển hệ điều hành, nhưng vẫn đối chiếu toàn bộ nội dung còn lại. Không ghi chuẩn hóa xuống dòng vào `data/raw`.
