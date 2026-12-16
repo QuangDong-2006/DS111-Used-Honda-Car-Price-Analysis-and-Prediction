@@ -1,0 +1,718 @@
+﻿price_vnd,log_price,model,variant,year,xe_age,km_driven,km_thieu,gearbox,fuel_type,origin,body_type,seats,color,condition,co_dang_kiem,region,seller_type
+769000000,20.4606,CR-V,L,2022,4,72000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+249000000,19.333,City,1.5,2014,12,123000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+505000000,20.0401,CR-V,2.4,2017,9,90000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Hà Nội,Cửa hàng
+705000000,20.3737,HR-V,L,2026,0,10000.0,1,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Xám,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+245000000,19.3168,Civic,2.0,2009,17,121000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+719000000,20.3934,Civic,RS,2023,3,63000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+305000000,19.5358,CR-V,Không rõ,2010,16,130000.0,1,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+238000000,19.2878,CR-V,2.4,2009,17,154000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Xám,Đã sử dụng,1,Đồng Nai,Cửa hàng
+365000000,19.7154,City,Không rõ,2020,6,43000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+959000000,20.6814,CR-V,L,2024,2,19000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+699000000,20.3652,CR-V,G,2020,6,63000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Hà Nội,Cửa hàng
+650000000,20.2925,CR-V,L,2019,7,74000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+480000000,19.9893,CR-V,Không rõ,2015,11,41000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+665000000,20.3153,Civic,G,2023,3,23000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+249000000,19.333,Civic,2.0,2009,17,98000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+280000000,19.4503,Jazz,Không rõ,2018,8,53000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+318000000,19.5776,City,1.5,2018,8,83000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+220000000,19.2091,Accord,Không rõ,2009,17,180000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Bạc,Đã sử dụng,0,Tỉnh khác,Cá nhân
+435000000,19.8909,City,Sensing,2023,3,2550.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+639000000,20.2754,CR-V,L,2019,7,100000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+200000000,19.1138,Civic,2.0,2008,18,160000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+512000000,20.0538,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Xanh,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+1050000000,20.7721,CR-V,L,2025,1,17000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+299000000,19.516,City,Không rõ,2018,8,105000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+285000000,19.468,City,Không rõ,2020,6,73000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+668000000,20.3198,CR-V,1.5 Turbo,2018,8,84000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+295000000,19.5025,City,Không rõ,2017,9,70000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Nâu,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+250000000,19.337,Civic,Không rõ,2011,15,124985.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Hà Nội,Cá nhân
+245000000,19.3168,City,Không rõ,2014,12,90000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Đắk Lắk,Cửa hàng
+1080000000,20.8002,CR-V,RS,2024,2,4600.0,0,Tự động,Hybrid,Trung Quốc,SUV/Crossover,7,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+485000000,19.9997,Civic,RS,2019,7,100000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+280000000,19.4503,Civic,2.0,2008,18,159000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+547000000,20.12,BR-V,L,2023,3,11000.0,0,Tự động,Xăng,Thái Lan,MPV/Minivan,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+798000000,20.4976,HR-V,RS,2025,1,8000.0,0,Tự động,Hybrid,Không rõ,SUV/Crossover,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+186000000,19.0413,Civic,Không rõ,2006,20,99000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+585000000,20.1871,BR-V,L,2024,2,36000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+520000000,20.0693,City,RS,2026,0,2000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,0,Hà Nội,Cá nhân
+560000000,20.1434,BR-V,L,2024,2,36000.0,1,Tự động,Xăng,Mỹ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Đồng Nai,Cửa hàng
+470000000,19.9682,CR-V,2.4,2016,10,149700.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+610000000,20.229,HR-V,G,2023,3,22000.0,0,Tự động,Xăng,Mỹ,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+295000000,19.5025,City,Không rõ,2018,8,87000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Nâu,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+525000000,20.0789,HR-V,Không rõ,2021,5,56000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+295000000,19.5025,City,Không rõ,2020,6,87000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+585000000,20.1871,HR-V,Không rõ,2024,2,7926.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Đà Nẵng,Cá nhân
+399000000,19.8045,City,RS,2022,4,45000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+539000000,20.1052,City,Không rõ,2026,0,1003.0,1,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+260000000,19.3762,Civic,1.8,2007,19,67000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Bình Dương,Cá nhân
+310000000,19.5521,City,Không rõ,2019,7,130000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+599000000,20.2108,HR-V,RS,2022,4,61000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+659000000,20.3062,CR-V,L,2018,8,30000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Bạc,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+769000000,20.4606,CR-V,L,2022,4,72000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+290000000,19.4854,Jazz,RS,2018,8,87500.0,0,Tự động,Xăng,Thái Lan,Hatchback,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+275000000,19.4323,City,L,2017,9,96000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+669000000,20.3213,HR-V,RS,2023,3,19000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Cần Thơ,Cửa hàng
+569000000,20.1594,BR-V,G,2026,0,20000.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+348000000,19.6677,City,G,2021,5,45000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Không rõ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+660000000,20.3078,Civic,RS,2022,4,88000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,0,Đồng Nai,Cửa hàng
+248000000,19.3289,Accord,Không rõ,2007,19,89000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Xám,Đã sử dụng,0,Đà Nẵng,Cửa hàng
+509000000,20.048,Civic,1.8,2020,6,75000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+300000000,19.5193,Civic,2.0,2009,17,105000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+665000000,20.3153,CR-V,G,2020,6,100000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+299000000,19.516,Brio,RS,2019,7,86000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Vàng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+480000000,19.9893,CR-V,2.0,2015,11,41000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+315000000,19.5681,City,Không rõ,2017,9,17000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Nâu,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+310000000,19.5521,City,Không rõ,2019,7,90000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+539000000,20.1052,City,L,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+315000000,19.5681,City,1.5,2018,8,78000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Bình Dương,Cửa hàng
+507000000,20.044,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Mới,0,Đồng Nai,Cửa hàng
+329000000,19.6116,Brio,RS,2020,6,20000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Vàng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+315000000,19.5681,City,Không rõ,2019,7,100000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Bình Dương,Cá nhân
+319000000,19.5807,City,Không rõ,2018,8,28567.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+810000000,20.5125,CR-V,L,2022,4,44000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+240000000,19.2961,Civic,Không rõ,2012,14,100000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,1,Hà Nội,Cửa hàng
+462000000,19.9511,HR-V,L,2021,5,58000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+390000000,19.7817,Civic,Không rõ,2018,8,145000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,1,Đồng Nai,Cá nhân
+879000000,20.5943,CR-V,L,2023,3,7000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+270000000,19.4139,City,Không rõ,2016,10,90000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+339000000,19.6415,Brio,RS,2021,5,33000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+565000000,20.1523,Civic,G,2021,5,9000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+295000000,19.5025,CR-V,Không rõ,2010,16,120000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+569000000,20.1594,Civic,G,2021,5,9000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+405000000,19.8194,CR-V,2.4,2014,12,120000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+470000000,19.9682,Civic,RS,2019,7,110000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,1,Bình Dương,Cá nhân
+619000000,20.2436,Civic,RS,2020,6,69000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+535000000,20.0978,CR-V,Không rõ,2019,7,79000.0,1,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,1,Đắk Lắk,Cửa hàng
+310000000,19.5521,Civic,1.8,2014,12,112000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+349000000,19.6706,Brio,RS,2021,5,8500.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Cam,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+295000000,19.5025,City,Không rõ,2018,8,50000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+699000000,20.3652,Civic,G,2025,1,39000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Đồng Nai,Cửa hàng
+289000000,19.4819,City,Không rõ,2017,9,116000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+625000000,20.2533,Civic,Không rõ,2023,3,38000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+595000000,20.2041,Civic,RS,2021,5,70500.0,1,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cửa hàng
+395000000,19.7944,City,RS,2022,4,84500.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+315000000,19.5681,City,Không rõ,2017,9,10000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,0,Hà Nội,Cửa hàng
+429000000,19.877,City,RS,2022,4,44000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,0,Đồng Nai,Cá nhân
+570000000,20.1611,HR-V,G,2023,3,35000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+495000000,20.0201,CR-V,2.4,2017,9,90000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Xám,Đã sử dụng,0,Hà Nội,Cửa hàng
+298000000,19.5126,Brio,RS,2020,6,35000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Đỏ,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+218000000,19.2,CR-V,Không rõ,2010,16,22000.0,0,Tự động,Xăng,Malaysia,SUV/Crossover,5,Xám,Đã sử dụng,0,Hà Nội,Cửa hàng
+569000000,20.1594,City,Không rõ,2026,0,6.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+525000000,20.0789,Civic,Type R,2021,5,85633.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+468000000,19.964,CR-V,Không rõ,2015,11,106800.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Xám,Đã sử dụng,1,Đắk Lắk,Cá nhân
+479000000,19.9872,Civic,G,2019,7,120000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xám,Đã sử dụng,0,Bình Dương,Cửa hàng
+309000000,19.5489,City,RS,2021,5,113000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+789000000,20.4863,CR-V,G,2023,3,51809.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+578000000,20.1751,Civic,RS,2019,7,54000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+375000000,19.7424,City,RS,2021,5,86000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+535000000,20.0978,Civic,Không rõ,2019,7,70000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Không rõ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+369000000,19.7263,City,Không rõ,2020,6,50000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Nâu,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+170000000,18.9513,Civic,1.8,2008,18,100000.0,0,Số sàn,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+760000000,20.4488,CR-V,1.5 Turbo,2020,6,27000.0,0,Bán tự động,Xăng,Thái Lan,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+715000000,20.3878,CR-V,L,2021,5,66000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+360000000,19.7016,City,1.5,2018,8,38000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+505000000,20.0401,Accord,2.4,2017,9,120000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+680000000,20.3376,HR-V,L,2025,1,12000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đen,Đã sử dụng,1,Đà Nẵng,Cửa hàng
+339000000,19.6415,CR-V,2.4,2014,12,130000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Đà Nẵng,Cửa hàng
+275000000,19.4323,City,Sport,2017,9,95258.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Nâu,Đã sử dụng,0,Bình Dương,Cửa hàng
+225000000,19.2316,Civic,2.0,2011,15,188471.0,0,Tự động,Xăng,Không rõ,Sedan,5,Nâu,Đã sử dụng,0,Đà Nẵng,Cá nhân
+360000000,19.7016,Civic,G,2019,7,70000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+752000000,20.4382,Civic,G,2026,0,3000.0,1,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+369000000,19.7263,CR-V,2.4,2014,12,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Nâu,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+290000000,19.4854,Civic,2.0,2012,14,170000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,1,Đồng Nai,Cá nhân
+368000000,19.7236,City,Không rõ,2020,6,79000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+298000000,19.5126,Brio,RS,2020,6,30000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Xám,Đã sử dụng,1,Đồng Nai,Cửa hàng
+469000000,19.9661,Civic,E,2018,8,43000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,1,Đồng Nai,Cửa hàng
+339000000,19.6415,Brio,RS,2021,5,44000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Cam,Đã sử dụng,1,Đồng Nai,Cửa hàng
+785000000,20.4812,CR-V,L,2021,5,27000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+379000000,19.753,City,RS,2021,5,100000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Đồng Nai,Cá nhân
+588000000,20.1922,HR-V,G,2024,2,60000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+290000000,19.4854,City,Không rõ,2018,8,387000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+555000000,20.1345,Civic,G,2021,5,22000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+615000000,20.2371,HR-V,RS,2022,4,58000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+405000000,19.8194,City,L,2022,4,44000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+545000000,20.1163,Civic,RS,2019,7,74000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+255000000,19.3568,Accord,Không rõ,2007,19,100000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Xanh,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+560000000,20.1434,BR-V,L,2024,2,59000.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+489000000,20.0079,City,RS,2025,1,15000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+389000000,19.7791,CR-V,2.0,2014,12,136000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Đen,Đã sử dụng,1,Đà Nẵng,Cá nhân
+695000000,20.3594,CR-V,L,2019,7,40000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+720000000,20.3948,CR-V,L,2022,4,68500.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Xám,Đã sử dụng,1,Bình Dương,Cửa hàng
+615000000,20.2371,CR-V,Không rõ,2019,7,90273.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Hà Nội,Cửa hàng
+745000000,20.4289,CR-V,L,2021,5,52000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+660000000,20.3078,Civic,RS,2022,4,88000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,1,Đồng Nai,Cửa hàng
+395000000,19.7944,City,L,2022,4,5800.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+855000000,20.5666,Civic,RS,2024,2,33000.0,0,Tự động,Hybrid,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+609000000,20.2273,BR-V,L,2025,1,6600.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+245000000,19.3168,Civic,Không rõ,2008,18,10000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Đen,Đã sử dụng,1,Đà Nẵng,Cửa hàng
+369000000,19.7263,Jazz,RS,2019,7,50000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Đỏ,Đã sử dụng,0,Hà Nội,Cửa hàng
+979000000,20.702,CR-V,L,2024,2,19000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+688000000,20.3493,CR-V,G,2020,6,80000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+292000000,19.4923,Brio,RS,2019,7,71000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+549000000,20.1236,Civic,RS,2019,7,87000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+699000000,20.3652,Civic,RS,2023,3,63000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,0,Đồng Nai,Cửa hàng
+339000000,19.6415,City,Không rõ,2018,8,78000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+230000000,19.2536,Civic,Không rõ,2011,15,164770.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+295000000,19.5025,City,Không rõ,2018,8,112000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Hà Nội,Cá nhân
+306000000,19.5391,City,Không rõ,2017,9,96000.0,1,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Bình Dương,Cửa hàng
+205000000,19.1385,Civic,2.0,2008,18,145000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Đã sử dụng,0,Hà Nội,Cá nhân
+830000000,20.5369,CR-V,L,2021,5,27000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+680000000,20.3376,HR-V,Không rõ,2021,5,32333.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Hà Nội,Cá nhân
+655000000,20.3001,Civic,G,2023,3,50000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+555000000,20.1345,Civic,G,2021,5,66000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+330000000,19.6146,City,Không rõ,2018,8,62000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,0,Bình Dương,Cá nhân
+760000000,20.4488,Civic,RS,2023,3,13000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+525000000,20.0789,Civic,1.5,2020,6,107000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+460000000,19.9467,City,RS,2024,2,41000.0,1,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Đắk Lắk,Cá nhân
+275000000,19.4323,City,Không rõ,2016,10,135000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Nâu,Đã sử dụng,1,Bình Dương,Cá nhân
+385000000,19.7688,CR-V,Không rõ,2014,12,1200.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Bạc,Đã sử dụng,0,Hà Nội,Cửa hàng
+695000000,20.3594,Civic,RS,2023,3,50000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+445000000,19.9136,Civic,Không rõ,2019,7,75000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Đỏ,Đã sử dụng,1,Bình Dương,Cửa hàng
+316000000,19.5713,Civic,1.8,2015,11,100000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Nâu,Đã sử dụng,1,Hà Nội,Cửa hàng
+450000000,19.9248,Civic,Không rõ,2020,6,68000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+428000000,19.8746,City,RS,2022,4,37000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Không rõ,Đã sử dụng,1,Bình Dương,Cửa hàng
+360000000,19.7016,CR-V,2.4,2013,13,112230.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Nâu,Đã sử dụng,0,Cần Thơ,Cửa hàng
+509000000,20.048,Civic,Không rõ,2020,6,76000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xanh,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+455000000,19.9358,City,RS,2025,1,48000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+299990000,19.5193,Brio,RS,2021,5,37198.0,1,Tự động,Xăng,Không rõ,Hatchback,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cá nhân
+265000000,19.3952,CR-V,2.0,2010,16,178000.0,0,Tự động,Xăng,Malaysia,SUV/Crossover,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+509000000,20.048,Civic,G,2020,6,74000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+370000000,19.729,City,L,2021,5,72000.0,0,Bán tự động,Xăng,Không rõ,Sedan,7,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+478000000,19.9851,Civic,L,2018,8,100000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+280000000,19.4503,Accord,Không rõ,2011,15,16000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cửa hàng
+419000000,19.8534,City,RS,2022,4,36000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+705000000,20.3737,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Nhật Bản,MPV/Minivan,7,Không rõ,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+390000000,19.7817,City,RS,2021,5,73000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Đồng Nai,Cửa hàng
+215000000,19.1861,Accord,Không rõ,2007,19,100000.0,0,Tự động,Xăng,Ấn Độ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+999000000,20.7223,CR-V,L,2025,1,13000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+435000000,19.8909,CR-V,Không rõ,2016,10,100588.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Nâu,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+269000000,19.4102,CR-V,Không rõ,2010,16,180000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+300000000,19.5193,City,1.5,2017,9,107000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+350000000,19.6734,Odyssey,EX,2008,18,71000.0,0,Tự động,Xăng,Ấn Độ,MPV/Minivan,7,Vàng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+620000000,20.2452,CR-V,L,2018,8,60000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+450000000,19.9248,Civic,E,2019,7,68683.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+178000000,18.9973,Civic,1.8,2008,18,172686.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Đồng Nai,Cá nhân
+289000000,19.4819,City,Không rõ,2018,8,68000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Bình Dương,Cửa hàng
+735000000,20.4154,CR-V,L,2021,5,61438.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Đà Nẵng,Cửa hàng
+629000000,20.2596,BR-V,Không rõ,2026,0,14000.0,1,Tự động,Xăng,Mỹ,MPV/Minivan,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+705000000,20.3737,BR-V,Không rõ,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+525000000,20.0789,Civic,G,2019,7,30000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+295000000,19.5025,Brio,RS,2020,6,40000.0,0,Tự động,Xăng,Việt Nam,Hatchback,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+770000000,20.4619,CR-V,L,2022,4,72000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+305000000,19.5358,City,Không rõ,2018,8,68000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Cần Thơ,Cửa hàng
+599000000,20.2108,Civic,G,2021,5,49900.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+315000000,19.5681,Jazz,RS,2017,9,95000.0,0,Tự động,Xăng,Thái Lan,Hatchback,5,Không rõ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+319000000,19.5807,Brio,RS,2021,5,60000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Vàng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+280000000,19.4503,Brio,RS,2019,7,67000.0,1,Tự động,Xăng,Thái Lan,Hatchback,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+800000000,20.5001,Civic,RS,2025,1,12000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+586000000,20.1888,CR-V,G,2018,8,120000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+588000000,20.1922,HR-V,G,2024,2,60000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+599000000,20.2108,Civic,RS,2020,6,52000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cá nhân
+595000000,20.2041,BR-V,G,2026,0,14000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+255000000,19.3568,CR-V,Không rõ,2011,15,12345.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+700000000,20.3666,HR-V,RS,2024,2,17000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Tỉnh khác,Cá nhân
+638000000,20.2738,BR-V,L,2025,1,2819.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+265000000,19.3952,City,1.5,2017,9,100000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,0,Đắk Lắk,Cửa hàng
+855000000,20.5666,CR-V,L,2023,3,39000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+400000000,19.807,Civic,Không rõ,2018,8,145000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+990000000,20.7132,CR-V,L,2025,1,19000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+835000000,20.5429,CR-V,Sensing,2023,3,50000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+669000000,20.3213,HR-V,Không rõ,2026,0,10000.0,1,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Xám,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+485000000,19.9997,CR-V,Không rõ,2017,9,65000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+319000000,19.5807,Civic,Không rõ,2014,12,130000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Nâu,Đã sử dụng,1,Đồng Nai,Cửa hàng
+600000000,20.2124,Odyssey,Không rõ,2016,10,100000.0,0,Tự động,Xăng,Mỹ,MPV/Minivan,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+550000000,20.1254,BR-V,L,2024,2,20000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Bà Rịa - Vũng Tàu,Cá nhân
+790000000,20.4875,Civic,RS,2024,2,22900.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,1,Tỉnh khác,Cá nhân
+599000000,20.2108,Civic,G,2021,5,29000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+440000000,19.9023,City,RS,2023,3,35000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+615000000,20.2371,HR-V,G,2026,0,10000.0,1,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Đen,Mới,0,Tỉnh khác,Cửa hàng
+560000000,20.1434,Civic,Không rõ,2021,5,55000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+513000000,20.0558,Civic,Không rõ,2020,6,85000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+607000000,20.224,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Tỉnh khác,Cửa hàng
+499000000,20.0281,City,RS,2026,0,1003.0,1,Tự động,Xăng,Trung Quốc,Sedan,5,Đen,Mới,0,Tỉnh khác,Cửa hàng
+465000000,19.9575,City,RS,2025,1,20.0,0,Bán tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Đắk Lắk,Cửa hàng
+1039000000,20.7615,CR-V,Không rõ,2026,0,10000.0,1,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+789000000,20.4863,Civic,Không rõ,2026,0,3000.0,1,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+228000000,19.2449,Odyssey,Không rõ,2005,21,60000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Xanh lá,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+250000000,19.337,City,Không rõ,2018,8,110000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,1,Tỉnh khác,Cá nhân
+260000000,19.3762,City,1.5,2014,12,99855.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+465000000,19.9575,CR-V,Không rõ,2017,9,65000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+619000000,20.2436,HR-V,G,2026,0,10000.0,1,Tự động,Xăng,Mỹ,SUV/Crossover,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+565000000,20.1523,BR-V,L,2024,2,110000.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+801000000,20.5014,HR-V,RS,2026,0,10000.0,1,Tự động,Hybrid,Thái Lan,SUV/Crossover,5,Vàng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+566000000,20.1541,BR-V,G,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+1195000000,20.9014,CR-V,RS,2026,0,10000.0,1,Tự động,Hybrid,Việt Nam,SUV/Crossover,5,Xám,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+559000000,20.1417,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+621000000,20.2468,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Đen,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+539000000,20.1052,Civic,RS,2020,6,9500.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+499000000,20.0281,City,G,2026,0,1003.0,1,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Mới,0,Tỉnh khác,Cửa hàng
+735000000,20.4154,Civic,RS,2024,2,34000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+265000000,19.3952,City,Không rõ,2017,9,17000.0,0,Bán tự động,Xăng,Việt Nam,Sedan,5,Không rõ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+220000000,19.2091,Civic,Không rõ,2006,20,160000.0,0,Tự động,Xăng,Ấn Độ,Sedan,5,Đen,Đã sử dụng,1,Đắk Lắk,Cá nhân
+1190000000,20.8972,CR-V,Không rõ,2026,0,10000.0,1,Tự động,Hybrid,Việt Nam,SUV/Crossover,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+569000000,20.1594,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+568000000,20.1576,Civic,G,2021,5,42000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+550000000,20.1254,Civic,G,2021,5,99000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Bình Dương,Cá nhân
+611000000,20.2306,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Xám,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+420000000,19.8558,Civic,Không rõ,2018,8,160000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,1,Hà Nội,Cá nhân
+950000000,20.672,CR-V,G,2025,1,8000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+468000000,19.964,City,RS,2025,1,54000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+450000000,19.9248,City,RS,2022,4,33300.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cửa hàng
+286000000,19.4715,City,Không rõ,2019,7,56000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+729000000,20.4072,CR-V,L,2021,5,95000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+525000000,20.0789,Civic,Không rõ,2021,5,110000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+299000000,19.516,City,1.5,2018,8,78000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Không rõ,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+410000000,19.8317,City,RS,2022,4,44000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,0,Cần Thơ,Cá nhân
+590000000,20.1956,Civic,RS,2020,6,50000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+739000000,20.4208,CR-V,L,2020,6,79323.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Đồng Nai,Cửa hàng
+320000000,19.5838,City,Không rõ,2017,9,90000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Tỉnh khác,Cá nhân
+619000000,20.2436,HR-V,G,2023,3,9000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Không rõ,Đã sử dụng,1,Hà Nội,Cửa hàng
+588000000,20.1922,HR-V,Không rõ,2024,2,60000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+414999999,19.8438,City,Không rõ,2022,4,45000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+499000000,20.0281,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Không rõ,Mới,0,Hà Nội,Cửa hàng
+735000000,20.4154,HR-V,RS,2024,2,23000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Hà Nội,Cá nhân
+175000000,18.9803,Civic,2.0,2007,19,13600.0,0,Bán tự động,Xăng,Việt Nam,Sedan,5,Không rõ,Đã sử dụng,0,Bà Rịa - Vũng Tàu,Cửa hàng
+590000000,20.1956,BR-V,Không rõ,2026,0,12000.0,0,Tự động,Xăng,Thái Lan,MPV/Minivan,7,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+490000000,20.0099,Civic,G,2019,7,100000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+629000000,20.2596,Civic,1.5 Turbo,2023,3,52000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+550000000,20.1254,Civic,RS,2019,7,100000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,1,Bình Dương,Cá nhân
+245000000,19.3168,Civic,1.8,2011,15,80000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Đã sử dụng,0,Đà Nẵng,Cá nhân
+495000000,20.0201,Civic,Không rõ,2020,6,80000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Bình Dương,Cửa hàng
+665000000,20.3153,CR-V,L,2019,7,70000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Đen,Đã sử dụng,0,Bình Dương,Cửa hàng
+550000000,20.1254,Civic,Không rõ,2021,5,55000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+380000000,19.7557,City,L,2022,4,40000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tỉnh khác,Cửa hàng
+775000000,20.4684,CR-V,L,2022,4,62000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Xám,Đã sử dụng,0,Hà Nội,Cửa hàng
+245000000,19.3168,City,1.5,2017,9,130000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+679000000,20.3361,CR-V,L,2020,6,89000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+836000000,20.5441,CR-V,L,2023,3,80000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+580000000,20.1785,HR-V,G,2024,2,38000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đen,Đã sử dụng,1,Đồng Nai,Cửa hàng
+279000000,19.4467,Brio,RS,2019,7,63000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Đỏ,Đã sử dụng,0,Bình Dương,Cửa hàng
+700000000,20.3666,Civic,G,2025,1,39000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+539000000,20.1052,Civic,RS,2020,6,90000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+180000000,19.0085,Civic,2.0,2007,19,180000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,1,Đồng Nai,Cửa hàng
+540000000,20.1071,Civic,RS,2020,6,95000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+1050000000,20.7721,CR-V,L,2025,1,30000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Xanh,Đã sử dụng,0,Bình Dương,Cá nhân
+430000000,19.8793,City,RS,2022,4,136000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Tỉnh khác,Cá nhân
+175000000,18.9803,Civic,1.8,2008,18,125000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Hà Nội,Cá nhân
+459000000,19.9446,City,RS,2023,3,18000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Bình Dương,Cá nhân
+365000000,19.7154,City,L,2021,5,37000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xanh,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+329000000,19.6116,Brio,RS,2020,6,20000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Vàng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+315000000,19.5681,Jazz,RS,2017,9,90000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Không rõ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+899000000,20.6168,CR-V,L,2023,3,11000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+290000000,19.4854,City,1.5,2018,8,145000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,1,Tỉnh khác,Cửa hàng
+699000000,20.3652,Civic,RS,2023,3,63000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,1,Đồng Nai,Cửa hàng
+590000000,20.1956,HR-V,G,2023,3,23000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Tỉnh khác,Cá nhân
+819000000,20.5236,Accord,Không rõ,2021,5,91245.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+840000000,20.5489,Civic,RS,2026,0,3000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+210000000,19.1626,Civic,Không rõ,2007,19,122000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Bình Dương,Cá nhân
+715000000,20.3878,HR-V,Không rõ,2023,3,22000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+445000000,19.9136,CR-V,Không rõ,2016,10,119000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+399999999,19.807,City,Không rõ,2021,5,80000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+420000000,19.8558,Civic,1.8,2018,8,102000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+638000000,20.2738,BR-V,L,2025,1,2819.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+435000000,19.8909,CR-V,Không rõ,2015,11,80000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+290000000,19.4854,City,Không rõ,2016,10,80900.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+200000000,19.1138,Civic,Không rõ,2009,17,162487.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Tỉnh khác,Cá nhân
+155000000,18.8589,Civic,1.8,2007,19,130000.0,0,Số sàn,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tỉnh khác,Cá nhân
+665000000,20.3153,Civic,G,2023,3,52000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+579000000,20.1768,BR-V,L,2024,2,35000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+930000000,20.6507,CR-V,L,2023,3,123456.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+1059000000,20.7806,CR-V,Không rõ,2023,3,30000.0,0,Tự động,Hybrid,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+1080000000,20.8002,CR-V,Không rõ,2024,2,40000.0,0,Tự động,Hybrid,Thái Lan,SUV/Crossover,7,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+771000000,20.4632,CR-V,L,2023,3,32000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Không rõ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+569000000,20.1594,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+468000000,19.964,City,RS,2025,1,54000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+960000000,20.6824,CR-V,Không rõ,2024,2,60000.0,0,Tự động,Hybrid,Thái Lan,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Hà Nội,Cửa hàng
+699000000,20.3652,Civic,RS,2022,4,85000.0,1,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+445000000,19.9136,CR-V,2.0,2016,10,90000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+385000000,19.7688,HR-V,L,2021,5,65000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+780000000,20.4748,CR-V,L,2021,5,61000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+319000000,19.5807,City,1.5,2018,8,92000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Đã sử dụng,1,Hà Nội,Cửa hàng
+700000000,20.3666,CR-V,L,2020,6,78900.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Đen,Đã sử dụng,1,Hà Nội,Cá nhân
+639000000,20.2754,CR-V,E,2020,6,82000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+456000000,19.938,City,RS,2023,3,30000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+525000000,20.0789,BR-V,L,2024,2,1234.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+835000000,20.5429,HR-V,E,2026,0,10000.0,1,Tự động,Hybrid,Trung Quốc,SUV/Crossover,5,Trắng,Mới,0,Hà Nội,Cá nhân
+475000000,19.9788,HR-V,L,2018,8,86000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Hà Nội,Cá nhân
+340000000,19.6445,CR-V,2.4,2014,12,120000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Bạc,Đã sử dụng,0,Hà Nội,Cửa hàng
+339000000,19.6415,Brio,Không rõ,2021,5,17000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Cam,Đã sử dụng,0,Bình Dương,Cửa hàng
+705000000,20.3737,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Hà Nội,Cửa hàng
+178000000,18.9973,Civic,Không rõ,2006,20,123456.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Bình Dương,Cửa hàng
+899000000,20.6168,CR-V,1.5 Turbo,2023,3,11000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+135000000,18.7208,Civic,1.8,2008,18,140000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+1100000000,20.8186,CR-V,E,2026,0,10000.0,1,Tự động,Hybrid,Trung Quốc,SUV/Crossover,5,Trắng,Mới,0,Hà Nội,Cửa hàng
+235000000,19.2751,CR-V,2.4,2010,16,120000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+1199000000,20.9048,CR-V,E,2026,0,10000.0,1,Tự động,Hybrid,Trung Quốc,SUV/Crossover,7,Đen,Mới,0,Hà Nội,Cửa hàng
+298000000,19.5126,City,Không rõ,2018,8,123456.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cá nhân
+1050000000,20.7721,HR-V,L,2026,0,10000.0,1,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Đỏ,Mới,0,Hà Nội,Cửa hàng
+1200000000,20.9056,CR-V,L,2026,0,10000.0,1,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Trắng,Mới,0,Hà Nội,Cửa hàng
+428000000,19.8746,CR-V,2.4,2016,10,115000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+780000000,20.4748,HR-V,RS,2026,0,10000.0,1,Tự động,Hybrid,Trung Quốc,SUV/Crossover,5,Vàng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+170000000,18.9513,Civic,2.0,2007,19,150000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Đà Nẵng,Cá nhân
+320000000,19.5838,Accord,Không rõ,2012,14,150000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+395000000,19.7944,CR-V,2.0,2015,11,79000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+468000000,19.964,City,RS,2023,3,38000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Đỏ,Đã sử dụng,0,Bình Dương,Cá nhân
+360000000,19.7016,City,Không rõ,2018,8,37000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+525000000,20.0789,Civic,G,2019,7,29000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+1050000000,20.7721,CR-V,L,2026,0,10000.0,1,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Trắng,Mới,0,Hà Nội,Cửa hàng
+699000000,20.3652,Civic,RS,2022,4,41000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+499000000,20.0281,Civic,Không rõ,2018,8,58000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+345000000,19.6591,CR-V,2.0,2016,10,106350.0,1,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Bạc,Đã sử dụng,0,Bình Dương,Cửa hàng
+899000000,20.6168,CR-V,Black Edition,2021,5,60000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+840000000,20.5489,Civic,RS,2026,0,3000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cá nhân
+1215000000,20.918,CR-V,RS,2026,0,10000.0,1,Tự động,Hybrid,Trung Quốc,SUV/Crossover,5,Đen,Mới,0,Hà Nội,Cửa hàng
+569000000,20.1594,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+485000000,19.9997,City,RS,2024,2,41000.0,1,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,0,Hà Nội,Cửa hàng
+1158000000,20.87,CR-V,E,2025,1,9100.0,0,Tự động,Hybrid,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+638000000,20.2738,CR-V,Không rõ,2018,8,91000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+585000000,20.1871,CR-V,L,2018,8,93000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+180000000,19.0085,Civic,Không rõ,2008,18,236000.0,0,Số sàn,Xăng,Mỹ,Sedan,5,Đen,Đã sử dụng,1,Bình Dương,Cá nhân
+189000000,19.0573,Civic,2.0,2007,19,234567.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xám,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+449000000,19.9225,City,RS,2022,4,31000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Cần Thơ,Cửa hàng
+555000000,20.1345,BR-V,Không rõ,2024,2,55000.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+486000000,20.0017,HR-V,1.8,2021,5,64000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Bình Dương,Cửa hàng
+609000000,20.2273,HR-V,G,2024,2,18000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+505000000,20.0401,City,RS,2025,1,5500.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+718000000,20.392,CR-V,L,2021,5,66000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Bạc,Đã sử dụng,0,Bình Dương,Cửa hàng
+380000000,19.7557,CR-V,Không rõ,2015,11,128936.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+480000000,19.9893,City,RS,2024,2,43000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+500000000,20.0301,Civic,Không rõ,2018,8,58000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+685000000,20.3449,CR-V,L,2020,6,93000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+510000000,20.0499,City,RS,2025,1,11933.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+320000000,19.5838,City,Không rõ,2016,10,57000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+335000000,19.6296,Brio,RS,2021,5,18000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+679000000,20.3361,Odyssey,2.4,2016,10,98000.0,0,Tự động,Xăng,Mỹ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Bà Rịa - Vũng Tàu,Cá nhân
+330000000,19.6146,City,Không rõ,2016,10,86000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Nâu,Đã sử dụng,1,Bà Rịa - Vũng Tàu,Cá nhân
+330000000,19.6146,City,Không rõ,2016,10,86000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Bà Rịa - Vũng Tàu,Cá nhân
+300000000,19.5193,City,Không rõ,2016,10,50000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cá nhân
+300000000,19.5193,Brio,Không rõ,2021,5,150000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+285000000,19.468,City,Không rõ,2018,8,138000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+500000000,20.0301,Civic,Không rõ,2020,6,42000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+535000000,20.0978,BR-V,Không rõ,2025,1,4710.0,1,Tự động,Xăng,Không rõ,MPV/Minivan,7,Không rõ,Đã sử dụng,0,Hà Nội,Cửa hàng
+200000000,19.1138,CR-V,Không rõ,2007,19,180000.0,0,Tự động,Xăng,Malaysia,SUV/Crossover,5,Đen,Đã sử dụng,1,Bà Rịa - Vũng Tàu,Cá nhân
+180000000,19.0085,Civic,Không rõ,2010,16,20000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Hà Nội,Cửa hàng
+429000000,19.877,Civic,Không rõ,2018,8,81000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+279000000,19.4467,City,Không rõ,2018,8,87000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Cần Thơ,Cửa hàng
+165000000,18.9215,Civic,Không rõ,2006,20,15000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Cần Thơ,Cửa hàng
+690000000,20.3522,HR-V,Không rõ,2021,5,32330.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Hà Nội,Cá nhân
+340000000,19.6445,City,Không rõ,2018,8,72000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+840000000,20.5489,CR-V,L,2023,3,32000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đen,Đã sử dụng,1,Hà Nội,Cá nhân
+195000000,19.0885,Civic,Không rõ,2009,17,123456.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Cần Thơ,Cá nhân
+245000000,19.3168,CR-V,Không rõ,2009,17,150000.0,0,Tự động,Xăng,Malaysia,SUV/Crossover,5,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+455000000,19.9358,CR-V,2.4,2017,9,100000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+270000000,19.4139,City,Không rõ,2016,10,98000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+385000000,19.7688,HR-V,L,2021,5,51000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+565000000,20.1523,BR-V,Không rõ,2025,1,18500.0,0,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+320000000,19.5838,Accord,Không rõ,2008,18,15000.0,0,Tự động,Xăng,Ấn Độ,Sedan,5,Bạc,Đã sử dụng,1,Đồng Nai,Cửa hàng
+489000000,20.0079,Civic,Không rõ,2021,5,104000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+338000000,19.6386,City,Không rõ,2019,7,86000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+440000000,19.9023,City,RS,2022,4,90000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Đà Nẵng,Cá nhân
+720000000,20.3948,Civic,RS,2023,3,63000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+259000000,19.3723,City,Không rõ,2016,10,200000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Nâu,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+285000000,19.468,City,Không rõ,2020,6,73000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+955000000,20.6772,CR-V,Không rõ,2024,2,18000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+280000000,19.4503,Civic,2.0,2009,17,160000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+350000000,19.6734,Jazz,RS,2018,8,35000.0,0,Tự động,Xăng,Thái Lan,Hatchback,5,Cam,Đã sử dụng,0,Hà Nội,Cửa hàng
+535000000,20.0978,BR-V,L,2024,2,36000.0,1,Tự động,Xăng,Không rõ,MPV/Minivan,7,Đen,Đã sử dụng,1,Đà Nẵng,Cửa hàng
+634500000,20.2683,BR-V,Không rõ,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Cần Thơ,Cửa hàng
+569000000,20.1594,City,Không rõ,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Cần Thơ,Cửa hàng
+585000000,20.1871,Civic,RS,2020,6,56000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+660000000,20.3078,CR-V,L,2018,8,55000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+155000000,18.8589,Civic,2.0,2007,19,25700.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+225000000,19.2316,CR-V,Không rõ,2010,16,42888.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Bạc,Đã sử dụng,1,Hà Nội,Cửa hàng
+295000000,19.5025,City,Không rõ,2017,9,185000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Đen,Đã sử dụng,1,Tỉnh khác,Cá nhân
+698000000,20.3637,CR-V,L,2019,7,20000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+258000000,19.3685,City,Không rõ,2019,7,125699.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+520000000,20.0693,Civic,Không rõ,2020,6,54000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cá nhân
+249000000,19.333,City,Không rõ,2014,12,77000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+739000000,20.4208,Civic,Không rõ,2023,3,2862.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+299000000,19.516,Brio,RS,2020,6,40000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+288000000,19.4785,City,1.5,2017,9,96000.0,1,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+509000000,20.048,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Đồng Nai,Cửa hàng
+715000000,20.3878,HR-V,RS,2023,3,21995.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+1125000000,20.841,CR-V,E,2024,2,53000.0,0,Tự động,Hybrid,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+635000000,20.2691,Civic,G,2022,4,69000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+346000000,19.6619,City,Không rõ,2019,7,110000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+165000000,18.9215,Jazz,Không rõ,2007,19,150000.0,0,Tự động,Xăng,Mỹ,Hatchback,5,Đen,Đã sử dụng,1,Tỉnh khác,Cá nhân
+398000000,19.802,City,RS,2021,5,31000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+206000000,19.1434,Civic,Không rõ,2009,17,100000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,1,Hà Nội,Cá nhân
+680000000,20.3376,CR-V,L,2019,7,98000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+665000000,20.3153,Civic,G,2023,3,52000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+789000000,20.4863,CR-V,G,2022,4,35000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+523000000,20.0751,Civic,RS,2019,7,135000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,1,Bình Dương,Cửa hàng
+145000000,18.7922,Civic,2.0,2006,20,111228.0,1,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Tỉnh khác,Cá nhân
+385000000,19.7688,City,Không rõ,2021,5,72000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+560000000,20.1434,BR-V,L,2024,2,59000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Đồng Nai,Cửa hàng
+400000000,19.807,City,RS,2021,5,30000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cá nhân
+350000000,19.6734,Jazz,Không rõ,2018,8,90000.0,0,Tự động,Xăng,Thái Lan,Hatchback,5,Đỏ,Đã sử dụng,1,Bình Dương,Cá nhân
+499000000,20.0281,City,1.5,2025,1,25000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+185000000,19.0359,Civic,Không rõ,2007,19,106985.0,0,Số sàn,Xăng,Việt Nam,Sedan,5,Xanh,Đã sử dụng,0,Tỉnh khác,Cá nhân
+405000000,19.8194,City,RS,2021,5,35000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+609000000,20.2273,Civic,G,2022,4,50000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+330000000,19.6146,Jazz,RS,2019,7,98000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+570000000,20.1611,HR-V,G,2023,3,53000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,0,Đồng Nai,Cá nhân
+800000000,20.5001,HR-V,Không rõ,2026,0,10000.0,1,Tự động,Hybrid,Thái Lan,SUV/Crossover,5,Vàng,Mới,0,Tỉnh khác,Cá nhân
+999000000,20.7223,CR-V,L,2025,1,20000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Trắng,Đã sử dụng,0,Bình Dương,Cá nhân
+769000000,20.4606,HR-V,1.5 Turbo,2024,2,30000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Bình Dương,Cá nhân
+468000000,19.964,City,RS,2025,1,5400.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xanh,Đã sử dụng,0,Bình Dương,Cửa hàng
+605000000,20.2207,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+1250000000,20.9464,CR-V,RS,2026,0,10000.0,1,Tự động,Hybrid,Việt Nam,SUV/Crossover,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+520000000,20.0693,BR-V,1.5,2023,3,41289.0,0,Tự động,Xăng,Nhật Bản,MPV/Minivan,7,Trắng,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+278000000,19.4431,City,Không rõ,2018,8,300000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+729000000,20.4072,CR-V,L,2021,5,95000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+669000000,20.3213,HR-V,RS,2022,4,29000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+255000000,19.3568,City,Không rõ,2017,9,90000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Cần Thơ,Cửa hàng
+345000000,19.6591,Civic,Không rõ,2015,11,130000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+290000000,19.4854,City,Không rõ,2018,8,100000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+360000000,19.7016,CR-V,2.4,2012,14,100000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Đen,Đã sử dụng,1,Hà Nội,Cá nhân
+420000000,19.8558,City,RS,2023,3,80000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+438000000,19.8977,City,1.5,2022,4,58000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Xám,Đã sử dụng,1,Bình Dương,Cửa hàng
+455000000,19.9358,City,RS,2024,2,63000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Đà Nẵng,Cửa hàng
+789000000,20.4863,CR-V,Không rõ,2022,4,35000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+455000000,19.9358,City,RS,2023,3,18000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Bình Dương,Cửa hàng
+295000000,19.5025,City,1.5,2016,10,78000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,0,Tỉnh khác,Cá nhân
+429000000,19.877,City,RS,2021,5,38000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+725000000,20.4017,CR-V,1.5 Turbo,2020,6,46718.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Hà Nội,Cá nhân
+398000000,19.802,City,RS,2022,4,83000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xanh,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+360000000,19.7016,City,Không rõ,2018,8,37000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+499000000,20.0281,Civic,Không rõ,2018,8,58000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+468000000,19.964,City,RS,2023,3,18000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Bình Dương,Cửa hàng
+465000000,19.9575,HR-V,L,2018,8,84000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Hà Nội,Cá nhân
+765000000,20.4554,CR-V,Không rõ,2021,5,68000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+350000000,19.6734,CR-V,2.4,2013,13,146000.0,0,Tự động,Xăng,Mỹ,SUV/Crossover,5,Nâu,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+518000000,20.0655,Civic,Không rõ,2021,5,57000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+475000000,19.9788,HR-V,Không rõ,2018,8,97824.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Bạc,Đã sử dụng,0,Đồng Nai,Cá nhân
+475000000,19.9788,HR-V,Không rõ,2018,8,91912.0,1,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Bạc,Đã sử dụng,0,Đồng Nai,Cá nhân
+265000000,19.3952,City,1.5,2016,10,220000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Đen,Đã sử dụng,1,Tỉnh khác,Cá nhân
+225000000,19.2316,City,Không rõ,2016,10,86000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+585000000,20.1871,Civic,G,2021,5,75000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+627000000,20.2565,HR-V,G,2026,0,10000.0,1,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,0,Cần Thơ,Cửa hàng
+415000000,19.8438,City,L,2023,3,57000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+815000000,20.5187,CR-V,L,2022,4,47000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+639000000,20.2754,CR-V,G,2019,7,78000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+440000000,19.9023,Civic,Không rõ,2018,8,103095.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+699000000,20.3652,HR-V,RS,2023,3,22500.0,1,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+295000000,19.5025,City,Không rõ,2016,10,100000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Hà Nội,Cửa hàng
+739000000,20.4208,CR-V,L,2020,6,45000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+420000000,19.8558,City,RS,2022,4,52000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+450000000,19.9248,HR-V,L,2019,7,80000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+260000000,19.3762,City,Không rõ,2016,10,80000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+285000000,19.468,CR-V,Không rõ,2010,16,108855.0,0,Tự động,Xăng,Malaysia,SUV/Crossover,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+335000000,19.6296,City,Không rõ,2018,8,150000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Bình Dương,Cửa hàng
+719000000,20.3934,Civic,RS,2023,3,60000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+580000000,20.1785,Civic,Không rõ,2021,5,75000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+729000000,20.4072,HR-V,L,2025,1,5000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+338000000,19.6386,Civic,Không rõ,2015,11,131000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+495000000,20.0201,City,RS,2024,2,9002.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+279000000,19.4467,City,Không rõ,2017,9,120000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cá nhân
+258000000,19.3685,CR-V,Không rõ,2009,17,170000.0,0,Tự động,Xăng,Malaysia,SUV/Crossover,5,Đen,Đã sử dụng,0,Hà Nội,Cá nhân
+275000000,19.4323,CR-V,Không rõ,2010,16,180000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+850000000,20.5607,CR-V,L,2019,7,37000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Không rõ,Đã sử dụng,0,Đắk Lắk,Cá nhân
+430000000,19.8793,CR-V,2.4,2016,10,120000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Hà Nội,Cửa hàng
+580000000,20.1785,HR-V,Không rõ,2024,2,48000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+720000000,20.3948,CR-V,L,2021,5,105000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+366000000,19.7181,City,1.5,2019,7,60000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Xanh,Đã sử dụng,1,Bình Dương,Cửa hàng
+810000000,20.5125,CR-V,L,2021,5,47905.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Hà Nội,Cá nhân
+569000000,20.1594,Civic,RS,2020,6,62000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+455000000,19.9358,CR-V,2.4,2015,11,120000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Xanh,Đã sử dụng,0,Hà Nội,Cửa hàng
+226000000,19.236,CR-V,2.4,2008,18,15000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Xám,Đã sử dụng,0,Hà Nội,Cửa hàng
+669000000,20.3213,HR-V,RS,2022,4,29000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+619000000,20.2436,Civic,G,2022,4,85000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+438000000,19.8977,City,L,2024,2,50000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+1039000000,20.7615,CR-V,Không rõ,2026,0,10000.0,1,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tỉnh khác,Cá nhân
+830000000,20.5369,CR-V,L,2023,3,50000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+335000000,19.6296,Jazz,RS,2018,8,90000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+630000000,20.2612,Civic,G,2022,4,99999.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Bình Dương,Cá nhân
+518000000,20.0655,Civic,Không rõ,2020,6,67000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+178000000,18.9973,Civic,Không rõ,2006,20,12345.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Cần Thơ,Cửa hàng
+470000000,19.9682,HR-V,L,2020,6,52000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+600000000,20.2124,CR-V,Không rõ,2016,10,112111.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,1,Đồng Nai,Cá nhân
+170000000,18.9513,Accord,2.4,2007,19,240000.0,0,Tự động,Xăng,Ấn Độ,Sedan,5,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+310000000,19.5521,Brio,RS,2021,5,62000.0,0,Tự động,Xăng,Thái Lan,Hatchback,5,Không rõ,Đã sử dụng,0,Hà Nội,Cửa hàng
+619000000,20.2436,Civic,1.5,2020,6,63000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+755000000,20.4422,CR-V,L,2021,5,80000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Không rõ,Đã sử dụng,0,Hà Nội,Cửa hàng
+630000000,20.2612,CR-V,L,2019,7,80000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+447000000,19.9181,City,L,2023,3,13000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+580000000,20.1785,HR-V,G,2024,2,48000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+698000000,20.3637,CR-V,1.5 Turbo,2021,5,66000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Xám,Đã sử dụng,1,Tỉnh khác,Cửa hàng
+345000000,19.6591,City,Không rõ,2020,6,67000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Nâu,Đã sử dụng,0,Bình Dương,Cá nhân
+555000000,20.1345,BR-V,G,2023,3,12000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+282000000,19.4574,CR-V,Không rõ,2011,15,125000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+665000000,20.3153,Civic,RS,2021,5,19000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+728000000,20.4058,CR-V,Không rõ,2020,6,89971.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+540000000,20.1071,Civic,Không rõ,2021,5,56000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+382000000,19.7609,City,Không rõ,2020,6,81000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+485000000,19.9997,CR-V,2.4,2017,9,90000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+395000000,19.7944,City,Không rõ,2021,5,80000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+415000000,19.8438,City,RS,2021,5,24000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+420000000,19.8558,HR-V,G,2018,8,99000.0,0,Bán tự động,Xăng,Không rõ,SUV/Crossover,5,Đen,Đã sử dụng,1,Bà Rịa - Vũng Tàu,Cá nhân
+460000000,19.9467,CR-V,Không rõ,2015,11,91000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+688000000,20.3493,CR-V,G,2020,6,67000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+715000000,20.3878,CR-V,G,2021,5,68000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Xanh,Đã sử dụng,1,Hà Nội,Cá nhân
+619000000,20.2436,Civic,G,2022,4,85000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+285000000,19.468,City,Không rõ,2015,11,158000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cá nhân
+580000000,20.1785,CR-V,E,2019,7,90000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+215000000,19.1861,CR-V,Không rõ,2010,16,330000.0,0,Tự động,Xăng,Việt Nam,MPV/Minivan,5,Bạc,Đã sử dụng,0,Tỉnh khác,Cá nhân
+815000000,20.5187,CR-V,L,2022,4,47000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+416000000,19.8462,CR-V,Không rõ,2015,11,100000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Nâu,Đã sử dụng,0,Hà Nội,Cửa hàng
+699000000,20.3652,HR-V,1.5,2023,3,17000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+495000000,20.0201,CR-V,2.0,2017,9,75000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Không rõ,Đã sử dụng,1,Bình Dương,Cửa hàng
+1250000000,20.9464,CR-V,E,2026,0,10000.0,1,Tự động,Hybrid,Không rõ,SUV/Crossover,7,Trắng,Mới,0,Hà Nội,Cửa hàng
+615000000,20.2371,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Không rõ,MPV/Minivan,7,Không rõ,Mới,0,Hà Nội,Cửa hàng
+675000000,20.3302,CR-V,L,2018,8,118000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tỉnh khác,Cá nhân
+729000000,20.4072,CR-V,L,2021,5,95000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Không rõ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+1208000000,20.9122,CR-V,RS,2026,0,10000.0,1,Tự động,Hybrid,Việt Nam,SUV/Crossover,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+235000000,19.2751,Civic,Không rõ,2009,17,134000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+619000000,20.2436,Civic,G,2023,3,49000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+679999999,20.3376,HR-V,RS,2024,2,50000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+1080000000,20.8002,CR-V,E,2024,2,40000.0,0,Tự động,Hybrid,Mỹ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+615000000,20.2371,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+336000000,19.6326,City,Không rõ,2017,9,80000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+492000000,20.014,Civic,G,2019,7,93000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+715000000,20.3878,CR-V,L,2021,5,66000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,0,Hà Nội,Cá nhân
+590000000,20.1956,CR-V,G,2019,7,55000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+595000000,20.2041,Civic,G,2022,4,73000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Đắk Lắk,Cửa hàng
+499000000,20.0281,City,RS,2026,0,1003.0,1,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Mới,0,Hà Nội,Cửa hàng
+495000000,20.0201,CR-V,2.0,2017,9,75000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+608000000,20.2257,HR-V,G,2026,0,10000.0,1,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Mới,0,Hà Nội,Cửa hàng
+460000000,19.9467,CR-V,2.0,2016,10,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,1,Hà Nội,Cá nhân
+720000000,20.3948,HR-V,Không rõ,2023,3,61000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Cần Thơ,Cá nhân
+610000000,20.229,Civic,RS,2021,5,100000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cá nhân
+535000000,20.0978,Civic,Không rõ,2021,5,70500.0,1,Tự động,Xăng,Thái Lan,Sedan,4,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+495000000,20.0201,BR-V,G,2023,3,53000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+395000000,19.7944,Jazz,Không rõ,2019,7,60000.0,0,Tự động,Xăng,Thái Lan,Hatchback,5,Trắng,Đã sử dụng,1,Tỉnh khác,Cá nhân
+680000000,20.3376,CR-V,Không rõ,2018,8,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Đắk Lắk,Cá nhân
+345000000,19.6591,Brio,Không rõ,2021,5,19789.0,0,Tự động,Xăng,Việt Nam,Hatchback,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+472000000,19.9725,CR-V,2.4,2016,10,11000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Không rõ,Đã sử dụng,0,Hà Nội,Cửa hàng
+365000000,19.7154,City,RS,2021,5,66000.0,1,Tự động,Xăng,Mỹ,Sedan,5,Đỏ,Đã sử dụng,1,Tỉnh khác,Cửa hàng
+240000000,19.2961,Civic,Không rõ,2014,12,145000.0,0,Số sàn,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+435000000,19.8909,City,RS,2022,4,40000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Đắk Lắk,Cá nhân
+645000000,20.2848,CR-V,L,2018,8,62000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+279000000,19.4467,City,Không rõ,2015,11,114000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Hà Nội,Cá nhân
+560000000,20.1434,Civic,G,2021,5,100000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,1,Đồng Nai,Cửa hàng
+819000000,20.5236,CR-V,G,2022,4,10000.0,0,Tự động,Xăng,Mỹ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+509000000,20.048,City,RS,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+720000000,20.3948,CR-V,L,2020,6,33600.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Không rõ,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+1107000000,20.8249,CR-V,L,2026,0,10000.0,1,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+705000000,20.3737,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+289000000,19.4819,City,Không rõ,2018,8,12345.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cá nhân
+677000000,20.3332,HR-V,G,2026,0,10000.0,1,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+345000000,19.6591,Brio,RS,2021,5,55000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Vàng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+650000000,20.2925,Odyssey,Không rõ,2016,10,105000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Bạc,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+479000000,19.9872,City,RS,2024,2,36000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,1,Đồng Nai,Cửa hàng
+430000000,19.8793,CR-V,2.0,2016,10,86123.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+680000000,20.3376,HR-V,RS,2023,3,56000.0,0,Tự động,Xăng,Hàn Quốc,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+500000000,20.0301,City,RS,2024,2,41000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+680000000,20.3376,HR-V,Không rõ,2023,3,57000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+1000000000,20.7233,CR-V,L,2024,2,20000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+459000000,19.9446,BR-V,Không rõ,2024,2,36000.0,1,Tự động,Xăng,Mỹ,MPV/Minivan,7,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+346000000,19.6619,City,Không rõ,2019,7,11000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+519000000,20.0674,Civic,G,2021,5,90000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+630000000,20.2612,CR-V,L,2018,8,100000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+500000000,20.0301,City,RS,2024,2,41000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tỉnh khác,Cá nhân
+345000000,19.6591,City,1.5,2018,8,68000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+569000000,20.1594,City,Không rõ,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+330000000,19.6146,City,Không rõ,2019,7,160000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Xanh,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+629000000,20.2596,Civic,G,2023,3,52000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+629000000,20.2596,Civic,G,2023,3,52000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+198000000,19.1038,Civic,2.0,2007,19,125453.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Đắk Lắk,Cửa hàng
+500000000,20.0301,HR-V,Không rõ,2021,5,36000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Đỏ,Đã sử dụng,0,Bình Dương,Cá nhân
+619000000,20.2436,HR-V,G,2025,1,9000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Đen,Đã sử dụng,1,Hà Nội,Cửa hàng
+969000000,20.6918,CR-V,L,2024,2,56000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+420000000,19.8558,City,RS,2021,5,60000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Hà Nội,Cá nhân
+515000000,20.0597,Civic,Không rõ,2021,5,89000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+475000000,19.9788,CR-V,Không rõ,2017,9,143116.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Nâu,Đã sử dụng,0,Đắk Lắk,Cá nhân
+688000000,20.3493,CR-V,G,2020,6,67000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+280000000,19.4503,Khác,1.5,2009,17,66000.0,0,Tự động,Xăng,Mỹ,Hatchback,5,Vàng,Đã sử dụng,0,Bình Dương,Cá nhân
+280000000,19.4503,CR-V,2.4,2011,15,150000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Nâu,Đã sử dụng,0,Bà Rịa - Vũng Tàu,Cá nhân
+499000000,20.0281,CR-V,Không rõ,2017,9,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+595000000,20.2041,CR-V,L,2018,8,76000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,0,Tỉnh khác,Cá nhân
+639000000,20.2754,HR-V,RS,2022,4,30000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Đà Nẵng,Cửa hàng
+500000000,20.0301,CR-V,2.4,2017,9,65000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+358000000,19.696,Brio,RS,2021,5,21000.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Đỏ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+335000000,19.6296,Brio,RS,2021,5,41396.0,0,Tự động,Xăng,Không rõ,Hatchback,5,Cam,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+225000000,19.2316,Accord,Không rõ,2008,18,130000.0,0,Tự động,Xăng,Ấn Độ,Sedan,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+494000000,20.018,City,RS,2026,0,1003.0,1,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Mới,0,Hà Nội,Cá nhân
+819000000,20.5236,Accord,1.5 Turbo,2021,5,35000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+668000000,20.3198,CR-V,1.5,2019,7,55000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+477000000,19.983,City,L,2026,0,1003.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Đỏ,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+395000000,19.7944,City,RS,2021,5,80000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Tỉnh khác,Cá nhân
+399000000,19.8045,City,L,2022,4,40000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Đã sử dụng,0,Hà Nội,Cửa hàng
+669000000,20.3213,CR-V,L,2019,7,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+1258000000,20.9528,CR-V,RS,2026,0,10000.0,1,Tự động,Hybrid,Việt Nam,SUV/Crossover,5,Đỏ,Mới,0,Tp Hồ Chí Minh,Cửa hàng
+668000000,20.3198,CR-V,1.5,2019,7,50000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+720000000,20.3948,Odyssey,Không rõ,2016,10,64000.0,0,Tự động,Xăng,Mỹ,MPV/Minivan,7,Đen,Đã sử dụng,0,Bà Rịa - Vũng Tàu,Cá nhân
+670000000,20.3228,CR-V,Không rõ,2018,8,57000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+285000000,19.468,Brio,RS,2019,7,40000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Trắng,Đã sử dụng,1,Đà Nẵng,Cá nhân
+570000000,20.1611,CR-V,G,2018,8,110395.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+604000000,20.2191,HR-V,G,2026,0,10000.0,1,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Đỏ,Mới,0,Hà Nội,Cửa hàng
+984000000,20.7071,CR-V,G,2026,0,10000.0,1,Tự động,Xăng,Trung Quốc,SUV/Crossover,7,Trắng,Mới,0,Hà Nội,Cửa hàng
+705300000,20.3741,BR-V,L,2026,0,14000.0,1,Tự động,Xăng,Trung Quốc,MPV/Minivan,7,Trắng,Mới,0,Hà Nội,Cửa hàng
+499000000,20.0281,City,RS,2025,1,7650.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+795000000,20.4939,HR-V,RS,2025,1,8500.0,1,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+225000000,19.2316,City,Không rõ,2017,9,120000.0,0,Số sàn,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Cần Thơ,Cửa hàng
+530000000,20.0884,City,RS,2025,1,6900.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+625000000,20.2533,Civic,G,2023,3,50000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+494000000,20.018,City,RS,2026,0,1003.0,1,Tự động,Xăng,Mỹ,Sedan,5,Xanh,Mới,0,Hà Nội,Cửa hàng
+1050000000,20.7721,CR-V,Không rõ,2025,1,15500.0,1,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+689000000,20.3508,HR-V,RS,2023,3,22500.0,1,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Xám,Đã sử dụng,0,Hà Nội,Cửa hàng
+460000000,19.9467,Civic,Không rõ,2019,7,210000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+315000000,19.5681,Brio,RS,2020,6,60000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Đỏ,Đã sử dụng,1,Đồng Nai,Cửa hàng
+799000000,20.4989,CR-V,Không rõ,2021,5,60000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,0,Hà Nội,Cửa hàng
+420000000,19.8558,CR-V,2.4,2016,10,190000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Nâu,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+249000000,19.333,Civic,Không rõ,2008,18,269559.0,0,Tự động,Xăng,Mỹ,Sedan,5,Đen,Đã sử dụng,1,Bà Rịa - Vũng Tàu,Cá nhân
+255000000,19.3568,City,1.5,2013,13,81000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,0,Cần Thơ,Cửa hàng
+625000000,20.2533,Civic,G,2023,3,50000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Không rõ,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+290000000,19.4854,City,1.5,2018,8,69000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Cần Thơ,Cửa hàng
+1018000000,20.7411,CR-V,1.5,2025,1,14000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+448000000,19.9203,CR-V,Không rõ,2016,10,100000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Nâu,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+175000000,18.9803,Civic,2.0,2006,20,180000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Xám,Đã sử dụng,0,Tỉnh khác,Cá nhân
+395000000,19.7944,City,Không rõ,2021,5,36021.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Cần Thơ,Cửa hàng
+285000000,19.468,CR-V,Không rõ,2012,14,160000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Nâu,Đã sử dụng,0,Hà Nội,Cá nhân
+520000000,20.0693,Civic,Không rõ,2019,7,54000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,0,Đà Nẵng,Cá nhân
+599000000,20.2108,HR-V,Không rõ,2021,5,100000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Đỏ,Đã sử dụng,1,Hà Nội,Cửa hàng
+146000000,18.7991,Civic,2.0,2007,19,180000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,1,Tỉnh khác,Cá nhân
+350000000,19.6734,City,Không rõ,2018,8,55000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+669000000,20.3213,CR-V,L,2019,7,81000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+330000000,19.6146,City,Không rõ,2019,7,240000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+430000000,19.8793,City,Không rõ,2023,3,10000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+789000000,20.4863,CR-V,L,2021,5,60000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+435000000,19.8909,CR-V,2.4,2015,11,140000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Nâu,Đã sử dụng,1,Tỉnh khác,Cá nhân
+620000000,20.2452,HR-V,Không rõ,2024,2,38000.0,1,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+268000000,19.4065,City,Không rõ,2016,10,70000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+238000000,19.2878,CR-V,Không rõ,2010,16,140000.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,5,Xám,Đã sử dụng,1,Hà Nội,Cửa hàng
+680000000,20.3376,HR-V,RS,2023,3,9000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Tỉnh khác,Cá nhân
+285000000,19.468,City,Không rõ,2017,9,110000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Hà Nội,Cá nhân
+360000000,19.7016,Civic,1.8,2012,14,19000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+338000000,19.6386,Brio,RS,2021,5,57000.0,0,Tự động,Xăng,Trung Quốc,Hatchback,5,Đỏ,Đã sử dụng,1,Tỉnh khác,Cửa hàng
+690000000,20.3522,Odyssey,Không rõ,2016,10,110000.0,0,Tự động,Xăng,Mỹ,MPV/Minivan,7,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+690000000,20.3522,CR-V,Không rõ,2022,4,107907.0,0,Tự động,Xăng,Việt Nam,SUV/Crossover,7,Nâu,Đã sử dụng,0,Tỉnh khác,Cửa hàng
+569000000,20.1594,Civic,G,2021,5,70500.0,1,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+518000000,20.0655,Civic,Không rõ,2021,5,90000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+350000000,19.6734,City,Không rõ,2018,8,55500.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Bạc,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+609000000,20.2273,HR-V,G,2024,2,17000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Xám,Đã sử dụng,1,Hà Nội,Cửa hàng
+300000000,19.5193,Brio,RS,2021,5,20000.0,0,Tự động,Xăng,Thái Lan,Hatchback,5,Vàng,Đã sử dụng,1,Hà Nội,Cửa hàng
+450000000,19.9248,Accord,Không rõ,2017,9,130000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+749000000,20.4342,HR-V,Không rõ,2024,2,10000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tỉnh khác,Cá nhân
+465000000,19.9575,City,RS,2023,3,18500.0,1,Tự động,Xăng,Mỹ,Sedan,5,Đỏ,Đã sử dụng,0,Bình Dương,Cá nhân
+690000000,20.3522,Civic,RS,2023,3,60000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+596000000,20.2058,HR-V,Không rõ,2024,2,67000.0,0,Tự động,Xăng,Trung Quốc,SUV/Crossover,5,Trắng,Đã sử dụng,1,Bình Dương,Cửa hàng
+455000000,19.9358,City,RS,2023,3,19000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+345000000,19.6591,City,Không rõ,2019,7,50000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Bạc,Đã sử dụng,1,Bình Dương,Cá nhân
+275000000,19.4323,City,1.5,2015,11,119000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Trắng,Đã sử dụng,1,Hà Nội,Cửa hàng
+600000000,20.2124,BR-V,Không rõ,2024,2,12000.0,0,Tự động,Xăng,Không rõ,MPV/Minivan,7,Xám,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+185000000,19.0359,Civic,2.0,2007,19,169000.0,0,Tự động,Xăng,Trung Quốc,Sedan,5,Đen,Đã sử dụng,0,Hà Nội,Cá nhân
+663000000,20.3123,CR-V,L,2018,8,100536.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Trắng,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+260000000,19.3762,City,Không rõ,2018,8,250000.0,0,Tự động,Xăng,Không rõ,Sedan,7,Bạc,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+700000000,20.3666,CR-V,Không rõ,2020,6,60730.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,5,Trắng,Đã sử dụng,0,Hà Nội,Cửa hàng
+669000000,20.3213,CR-V,L,2019,7,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+669000000,20.3213,CR-V,L,2019,7,81000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+500000000,20.0301,Accord,Không rõ,2017,9,131224.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cá nhân
+330000000,19.6146,Civic,Không rõ,2015,11,110000.0,0,Tự động,Xăng,Mỹ,Sedan,5,Trắng,Đã sử dụng,0,Đồng Nai,Cá nhân
+335000000,19.6296,City,Không rõ,2019,7,98000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Đồng Nai,Cá nhân
+569000000,20.1594,Civic,RS,2020,6,62000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+688000000,20.3493,HR-V,RS,2023,3,59000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tỉnh khác,Cá nhân
+499000000,20.0281,HR-V,L,2019,7,68000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Không rõ,Đã sử dụng,1,Cần Thơ,Cửa hàng
+515000000,20.0597,Civic,G,2021,5,77000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đen,Đã sử dụng,0,Tp Hồ Chí Minh,Cá nhân
+1205000000,20.9097,CR-V,E,2026,0,10000.0,0,Tự động,Hybrid,Việt Nam,SUV/Crossover,7,Đỏ,Đã sử dụng,0,Hà Nội,Cửa hàng
