@@ -1,0 +1,26 @@
+﻿cot,kieu,don_vi,vai_tro,luu_y,ung_vien_X,M6_hien_tai
+dong_csv,int64,Dòng CSV,Truy vết,Không dùng dự báo,False,False
+price_vnd,int64,Đồng,Giá gốc,Tiết lộ mục tiêu; không dùng trong X,False,False
+log_price,float64,Log đồng,Dẫn xuất từ giá,Tiết lộ mục tiêu; không dùng trong X,False,False
+model,object,Nhãn,Ghép nhóm và ứng viên dự báo,Giữ Khác; xác minh cách nhận diện dòng,True,True
+variant,object,Nhãn,Ứng viên dự báo,Giữ Không rõ,True,True
+year,int64,Năm,Ghép nhóm,Không dùng đồng thời với tuổi trong mô hình hiện tại,False,False
+xe_age,int64,Năm theo mốc 2026,Ứng viên dự báo,Không dùng để suy ra thời điểm thu thập,True,True
+km_driven,float64,Km,EDA quãng đường,Giữ NaN theo cờ; X dùng km_10k thay thế,False,False
+km_thieu,int64,0/1,Ứng viên dự báo,Cách hiểu cờ cần xác minh nguồn,True,True
+gearbox,object,Nhãn,Ứng viên dự báo,Nhóm hiếm cần cân nhắc khi mã hóa,True,False
+fuel_type,object,Nhãn,Ứng viên dự báo,Nhãn chưa phải kiểm chứng cấu hình hãng,True,True
+origin,object,Nhãn,Ứng viên dự báo,Giữ Không rõ; cần xác minh ý nghĩa xuất xứ,True,False
+body_type,object,Nhãn,Ứng viên dự báo,Rà chéo dòng và số chỗ,True,False
+seats,int64,Chỗ,Ứng viên dự báo,Không tự sửa cấu hình hiếm,True,False
+color,object,Nhãn,Ứng viên dự báo,Giữ Không rõ,True,False
+condition,object,Nhãn,Chọn mẫu,Hằng số trong mẫu xe cũ; không dùng X,False,False
+co_dang_kiem,int64,0/1,Ứng viên có điều kiện,Chưa xác minh ý nghĩa; M6 không dùng,True,False
+region,object,Nhãn,Ứng viên dự báo,Không xác nhận đại diện thị trường cả nước,True,True
+seller_type,object,Nhãn,So sánh và ứng viên dự báo,Không diễn giải hệ số như tác động nhân quả,True,True
+km_trong_tep,float64,Km ghi trong đầu vào,Đối chiếu,Không dùng làm số km quan sát hay đưa vào X,False,False
+price,float64,Triệu đồng,Mục tiêu y,"Giá rao giả định, không phải giá giao dịch",False,False
+km_10k,float64,10.000 km,Ứng viên dự báo,Học phép điền thiếu trong từng phần huấn luyện,True,True
+gia_bat_thuong,bool,Đúng/Sai,Rà soát,Dẫn xuất từ giá; không dùng X,False,False
+km_bat_thuong,bool,Đúng/Sai,Rà soát,Không dùng X trong cấu hình hiện tại,False,False
+cho_ngoi_hiem,bool,Đúng/Sai,Rà soát,Không phải xác nhận lỗi kỹ thuật,False,False

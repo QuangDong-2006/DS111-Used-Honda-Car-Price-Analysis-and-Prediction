@@ -1,0 +1,8 @@
+﻿phat_hien,bang_chung,quyet_dinh_de_xuat,rui_ro,cach_kiem_chung
+Tuổi và dòng gắn với mặt bằng giá,"Rho tuổi–giá -0,710, n=649; IQR theo dòng ở phần 6",M4 làm mốc model + xe_age,Cơ cấu mẫu không đại diện thị trường,MAE OOF cùng năm phần và cùng tin
+Km có quan hệ sau giữ dòng/năm,34 nhóm đủ chuẩn; 26 âm và 8 dương,M5 thêm km_10k và km_thieu,Không đồng nhất giữa nhóm; có sai số báo km,So MAE M4−M5 trên cùng bộ chia
+Thiếu km và nhãn chưa rõ,35/649 thiếu km; Không rõ ghi ở phần 2,"Điền km từ train, giữ cờ; giữ nhãn Không rõ",Khuyết có thể liên quan cơ cấu dòng/tuổi,Phân tích sai số theo thiếu km; so phương án trên cùng folds
+Nhóm hiếm và dòng ít tin,10 mức phân loại có dưới 3 tin (các biến có thể chồng lấp),OneHotEncoder handle_unknown và nhóm hiếm học trên train,Gộp có thể mất khác biệt quan trọng,"Đối chiếu min_frequency trong CV, không học từ phần đánh giá"
+Thuộc tính bổ sung,Phiên bản Không rõ: 226/649; RQ1 chưa kiểm soát mọi thuộc tính,"M6 thêm variant, fuel_type, region, seller_type",Không diễn giải người bán như tác động nhân quả,"So M4−M6, M5−M6 và sai số theo dòng/phiên bản"
+Đuôi giá và log mục tiêu,"Skew giá 0,614; log -0,276","Log là phép thử riêng, chưa đổi mục tiêu mô hình hiện tại",Sai lệch khi chuyển ngược và nhấn mạnh giá thấp,Quy đổi về triệu đồng trước so MAE trên cùng folds
+Tin có cờ và cấu hình hiếm,"17 tin, độ nhạy phần 8","Giữ trong mẫu chính, đối chiếu nguồn",Xóa theo giá có thể làm đánh giá lạc quan,So độ nhạy có bất định; không chọn cách xóa theo MAE mong muốn

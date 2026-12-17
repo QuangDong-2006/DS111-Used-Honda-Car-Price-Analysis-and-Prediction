@@ -1,0 +1,17 @@
+﻿dong_csv,nhom_trung,giu_lai,price_vnd,log_price,model,variant,year,xe_age,km_driven,km_thieu,gearbox,fuel_type,origin,body_type,seats,color,condition,co_dang_kiem,region,seller_type
+26,22,True,285000000,19.468,City,Không rõ,2020,6,73000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+260,234,True,468000000,19.964,City,RS,2025,1,54000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+325,234,False,468000000,19.964,City,RS,2025,1,54000.0,0,Tự động,Xăng,Việt Nam,Sedan,5,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+356,320,True,360000000,19.7016,City,Không rõ,2018,8,37000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+413,22,False,285000000,19.468,City,Không rõ,2020,6,73000.0,1,Tự động,Xăng,Việt Nam,Sedan,5,Trắng,Đã sử dụng,0,Bình Dương,Cửa hàng
+464,418,True,669000000,20.3213,HR-V,RS,2022,4,29000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+478,320,False,360000000,19.7016,City,Không rõ,2018,8,37000.0,0,Tự động,Xăng,Không rõ,Sedan,5,Đỏ,Đã sử dụng,0,Tp Hồ Chí Minh,Cửa hàng
+517,470,True,569000000,20.1594,Civic,RS,2020,6,62000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+520,418,False,669000000,20.3213,HR-V,RS,2022,4,29000.0,0,Tự động,Xăng,Thái Lan,SUV/Crossover,5,Trắng,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+551,503,True,688000000,20.3493,CR-V,G,2020,6,67000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+626,503,False,688000000,20.3493,CR-V,G,2020,6,67000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Xám,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+642,580,True,669000000,20.3213,CR-V,L,2019,7,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+677,610,True,669000000,20.3213,CR-V,L,2019,7,81000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+709,580,False,669000000,20.3213,CR-V,L,2019,7,80000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+710,610,False,669000000,20.3213,CR-V,L,2019,7,81000.0,0,Tự động,Xăng,Không rõ,SUV/Crossover,7,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng
+714,470,False,569000000,20.1594,Civic,RS,2020,6,62000.0,0,Tự động,Xăng,Thái Lan,Sedan,5,Đen,Đã sử dụng,1,Tp Hồ Chí Minh,Cửa hàng

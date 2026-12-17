@@ -1,0 +1,74 @@
+﻿bien,nhan,n,mau_so,ty_le,loai_muc
+model,CR-V,175,649,26.964560862865948,Từ 3 tin
+model,City,165,649,25.423728813559322,Từ 3 tin
+model,Civic,165,649,25.423728813559322,Từ 3 tin
+model,HR-V,59,649,9.090909090909092,Từ 3 tin
+model,Brio,27,649,4.160246533127889,Từ 3 tin
+model,BR-V,25,649,3.852080123266564,Từ 3 tin
+model,Accord,14,649,2.157164869029276,Từ 3 tin
+model,Jazz,11,649,1.694915254237288,Từ 3 tin
+model,Odyssey,7,649,1.078582434514638,Từ 3 tin
+model,Khác,1,649,0.15408320493066255,Hiếm (<3 tin)
+variant,Không rõ,226,649,34.82280431432974,Chưa rõ
+variant,RS,136,649,20.955315870570107,Từ 3 tin
+variant,L,99,649,15.254237288135593,Từ 3 tin
+variant,G,69,649,10.631741140215716,Từ 3 tin
+variant,1.5,29,649,4.4684129429892145,Từ 3 tin
+variant,2.0,29,649,4.4684129429892145,Từ 3 tin
+variant,2.4,26,649,4.006163328197227,Từ 3 tin
+variant,1.8,13,649,2.0030816640986133,Từ 3 tin
+variant,1.5 Turbo,8,649,1.2326656394453004,Từ 3 tin
+variant,E,8,649,1.2326656394453004,Từ 3 tin
+variant,Sensing,2,649,0.3081664098613251,Hiếm (<3 tin)
+variant,Type R,1,649,0.15408320493066255,Hiếm (<3 tin)
+variant,Sport,1,649,0.15408320493066255,Hiếm (<3 tin)
+variant,EX,1,649,0.15408320493066255,Hiếm (<3 tin)
+variant,Black Edition,1,649,0.15408320493066255,Hiếm (<3 tin)
+gearbox,Tự động,637,649,98.15100154083206,Từ 3 tin
+gearbox,Số sàn,6,649,0.9244992295839753,Từ 3 tin
+gearbox,Bán tự động,6,649,0.9244992295839753,Từ 3 tin
+fuel_type,Xăng,639,649,98.45916795069337,Từ 3 tin
+fuel_type,Hybrid,10,649,1.5408320493066257,Từ 3 tin
+origin,Không rõ,236,649,36.36363636363637,Chưa rõ
+origin,Việt Nam,176,649,27.11864406779661,Từ 3 tin
+origin,Thái Lan,128,649,19.722650231124806,Từ 3 tin
+origin,Trung Quốc,60,649,9.244992295839754,Từ 3 tin
+origin,Mỹ,35,649,5.3929121725731894,Từ 3 tin
+origin,Malaysia,6,649,0.9244992295839753,Từ 3 tin
+origin,Ấn Độ,6,649,0.9244992295839753,Từ 3 tin
+origin,Nhật Bản,1,649,0.15408320493066255,Hiếm (<3 tin)
+origin,Hàn Quốc,1,649,0.15408320493066255,Hiếm (<3 tin)
+body_type,Sedan,344,649,53.00462249614792,Từ 3 tin
+body_type,SUV/Crossover,233,649,35.901386748844374,Từ 3 tin
+body_type,Hatchback,39,649,6.00924499229584,Từ 3 tin
+body_type,MPV/Minivan,33,649,5.084745762711864,Từ 3 tin
+seats,5,502,649,77.34976887519261,Từ 3 tin
+seats,7,146,649,22.496147919876734,Từ 3 tin
+seats,4,1,649,0.15408320493066255,Hiếm (<3 tin)
+color,Trắng,240,649,36.97996918335902,Từ 3 tin
+color,Đen,111,649,17.103235747303543,Từ 3 tin
+color,Đỏ,104,649,16.024653312788907,Từ 3 tin
+color,Xám,53,649,8.166409861325116,Từ 3 tin
+color,Bạc,42,649,6.471494607087828,Từ 3 tin
+color,Không rõ,32,649,4.9306625577812015,Chưa rõ
+color,Xanh,29,649,4.4684129429892145,Từ 3 tin
+color,Nâu,24,649,3.6979969183359014,Từ 3 tin
+color,Vàng,8,649,1.2326656394453004,Từ 3 tin
+color,Cam,5,649,0.7704160246533128,Từ 3 tin
+color,Xanh lá,1,649,0.15408320493066255,Hiếm (<3 tin)
+condition,Đã sử dụng,649,649,100.0,Từ 3 tin
+co_dang_kiem,0,334,649,51.463790446841294,Từ 3 tin
+co_dang_kiem,1,315,649,48.536209553158706,Từ 3 tin
+region,Tp Hồ Chí Minh,296,649,45.60862865947612,Từ 3 tin
+region,Hà Nội,113,649,17.41140215716487,Từ 3 tin
+region,Bình Dương,66,649,10.169491525423728,Từ 3 tin
+region,Tỉnh khác,62,649,9.553158705701078,Từ 3 tin
+region,Đồng Nai,49,649,7.550077041602465,Từ 3 tin
+region,Đà Nẵng,23,649,3.5439137134052388,Từ 3 tin
+region,Cần Thơ,17,649,2.6194144838212634,Từ 3 tin
+region,Đắk Lắk,13,649,2.0030816640986133,Từ 3 tin
+region,Bà Rịa - Vũng Tàu,10,649,1.5408320493066257,Từ 3 tin
+seller_type,Cửa hàng,414,649,63.7904468412943,Từ 3 tin
+seller_type,Cá nhân,235,649,36.2095531587057,Từ 3 tin
+km_thieu,0,614,649,94.60708782742681,Từ 3 tin
+km_thieu,1,35,649,5.3929121725731894,Từ 3 tin

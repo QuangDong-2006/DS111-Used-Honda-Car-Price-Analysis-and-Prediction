@@ -1,0 +1,15 @@
+﻿model,body_type,seats,so_tin,tong_tin_dong,ty_le_cau_hinh_trong_dong
+Accord,Sedan,5,14,14,100.0
+BR-V,MPV/Minivan,7,25,25,100.0
+Brio,Hatchback,5,27,27,100.0
+CR-V,MPV/Minivan,5,1,175,0.5714285714285714
+CR-V,SUV/Crossover,5,62,175,35.42857142857143
+CR-V,SUV/Crossover,7,112,175,64.0
+City,Sedan,5,163,165,98.78787878787878
+City,Sedan,7,2,165,1.2121212121212122
+Civic,Sedan,4,1,165,0.6060606060606061
+Civic,Sedan,5,164,165,99.39393939393939
+HR-V,SUV/Crossover,5,59,59,100.0
+Jazz,Hatchback,5,11,11,100.0
+Khác,Hatchback,5,1,1,100.0
+Odyssey,MPV/Minivan,7,7,7,100.0

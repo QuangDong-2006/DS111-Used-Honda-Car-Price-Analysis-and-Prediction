@@ -1,0 +1,26 @@
+﻿cot,y_nghia,don_vi,vai_tro,kieu,so_muc
+dong_csv,Dòng CSV gốc tính tiêu đề là dòng 1,Dòng,Truy vết; không dùng X,int64,649
+price_vnd,Giá rao giả định theo tệp,Đồng,Đối chiếu đơn vị; không dùng X,int64,261
+log_price,Log tự nhiên của price_vnd đã làm tròn,Log đồng,Đối chiếu; tiết lộ giá,float64,257
+model,Dòng xe; có nhóm Khác,Nhãn,"Ghép nhóm RQ1, ứng viên X",object,10
+variant,Phiên bản; giữ Không rõ,Nhãn,Ứng viên X,object,15
+year,Năm sản xuất theo tin,Năm,Ghép nhóm; không dùng cùng tuổi trong X,int64,22
+xe_age,Tuổi theo mốc 2026 của tệp,Năm,Ứng viên X,int64,22
+km_driven,"Km quan sát, NaN theo cờ thiếu",Km,EDA và ứng viên X thay thế km_10k,float64,221
+km_thieu,"1 tạm hiểu là thiếu km, 0 là có km",0/1,Cờ thiếu; ý nghĩa cần xác minh,int64,2
+gearbox,Loại hộp số,Nhãn,Cấu hình; ứng viên X,object,3
+fuel_type,Loại nhiên liệu trong tệp,Nhãn,Ứng viên X,object,2
+origin,"Xuất xứ trong tệp, chưa xác minh nguồn",Nhãn,Giữ Không rõ,object,9
+body_type,Kiểu thân xe,Nhãn,Rà cấu hình; ứng viên X,object,4
+seats,Số chỗ trong tin,Chỗ,Rà cấu hình; ứng viên X,int64,3
+color,Màu xe,Nhãn,Giữ Không rõ,object,11
+condition,"Tình trạng, mẫu chỉ giữ Đã sử dụng",Nhãn,Chọn mẫu; không dùng X,object,1
+co_dang_kiem,"Cờ liên quan đăng kiểm, chưa rõ định nghĩa",0/1,Không suy ra hiệu lực pháp lý,int64,2
+region,Khu vực trong tin,Nhãn,Ứng viên X,object,9
+seller_type,Cửa hàng hoặc cá nhân,Nhãn,RQ1 và ứng viên X,object,2
+km_trong_tep,Km ghi trước khi khôi phục NaN,Km trong tệp,"Chỉ đối chiếu, không dùng X",float64,229
+price,price_vnd chia 1.000.000,Triệu đồng,Biến mục tiêu y,float64,261
+km_10k,Km quan sát chia 10.000,10.000 km,Ứng viên X,float64,221
+gia_bat_thuong,Cờ giá ngoài ngưỡng IQR chung,Đúng/Sai,Rà soát; tiết lộ giá,bool,2
+km_bat_thuong,Cờ km quan sát ngoài ngưỡng IQR chung,Đúng/Sai,Rà soát/độ nhạy,bool,2
+cho_ngoi_hiem,Tần suất số chỗ dưới 2% trong dòng có ≥20 tin,Đúng/Sai,"Rà soát, chưa phải lỗi",bool,2
