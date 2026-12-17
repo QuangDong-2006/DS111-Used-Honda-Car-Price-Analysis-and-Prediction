@@ -1,3 +1,7 @@
 ﻿kiem_tra,dat
-"Đủ bốn bảng kết quả, dự đoán, bộ chia và môi trường 03",True
-"Notebook 03 có đầu ra, đã chạy đủ theo thứ tự và không có lỗi",False
+Có tệp kết quả Random Forest,True
+Hash dữ liệu và bộ chia khớp,True
+Đúng lần chạy và đơn vị,True
+Mã dòng và giá rao khớp,True
+Phần đánh giá khớp bộ chia,True
+"Tính lại MAE, RMSE và R² từ dự đoán OOF",True

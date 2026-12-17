@@ -47,11 +47,17 @@ Notebook có một tiêu đề cấp 1 và đúng 10 phần cấp 2: phạm vi; 
 - RQ1 chỉ dùng nhóm cùng dòng × năm có ít nhất 3 tin mỗi bên: 26 nhóm, 398 tin (242 cửa hàng, 156 cá nhân), bao phủ 61,33% mẫu. Không có nhóm đạt chuẩn cho Accord, BR-V, Jazz, Odyssey và Khác. Trên cùng 398 tin, chênh trung bình thô +11,72 triệu và chuẩn hóa −3,65 triệu. Bảng và hình trình bày cả ba chênh trung bình (+61,13; +11,72; −3,65), tách việc đổi mẫu khỏi việc dùng chung trọng số.
 - Bootstrap 3.000 lần, seed 111, lấy lại trong từng ô dòng × năm × người bán, giữ n ô và trọng số, cho khoảng 95% [−12,90; +4,97] triệu. Chưa đủ bằng chứng xác định chiều chênh lệch người bán. Đây là khoảng có điều kiện theo cơ cấu đã chọn; tin đăng lại có thể làm khoảng quá hẹp, chưa suy ra tác động nhân quả.
 - Tái tính ba cờ đúng notebook 01 và đối chiếu từng tin với `01_can_doi_chieu.csv`: 18 lượt cờ trên 17 tin duy nhất, một tin có hai cờ. Phân tích chính giữ các tin này. Tạm tách hợp cờ còn 632 tin/598 có km, trung vị 475 triệu; 25 nhóm/376 tin so sánh, Δ −4,24 triệu, khoảng bootstrap tính lại [−13,62; +5,20]. Cả hai khoảng chứa 0, còn hệ số tương quan và độ lớn cụ thể thay đổi. Điều kiện đủ nhóm và trọng số được tính lại, không coi thay đổi phạm vi là hiệu ứng thuần của ngoại lệ.
-- RQ2 tham khảo đầu ra 03 sau 15 kiểm tra nhất quán nguồn, mã dòng, cột dùng chung, nhóm/bộ chia, môi trường, bảng in và các chỉ số dự đoán đã lưu. MAE M4/M5/M6 35,821/34,201/31,338 triệu; M4−M5 giảm 1,620 và M4−M6 giảm 4,483 triệu. Chỉ lưu dự đoán winner nên chưa tính lại độc lập MAE M4/M5 từ dự đoán từng mô hình; chưa có hash đầy đủ tám đầu vào. Đây là thử nghiệm OOF cùng nguồn, toàn bộ mẫu đã được EDA, chưa có kiểm thử độc lập sau chọn biến hoặc theo thời gian. EDA không huấn luyện lại mô hình.
+- RQ2 ở mức EDA ghi nhận km có tương quan âm trong 26/34 nhóm dòng và năm đủ mẫu. Notebook 03 đánh giá một pipeline Random Forest với km và cờ thiếu km. Notebook 02 đối chiếu hash, bộ chia và dự đoán để tính lại sai số. Thiết kế nhiều mô hình và chỉ số cũ được ghi ở phần kết quả lịch sử bên dưới.
 
 Đầu ra EDA gồm **36 bảng CSV và 13 hình PNG** mang tiền tố 02, cùng notebook đã chạy đủ 16 ô mã. Giữ các đầu ra cũ `02_gia_theo_dong.csv`, `02_nhom_so_sanh.csv`, `02_gia_va_tuoi.png`, `02_nguoi_ban.png`; bổ sung bảng độ phủ, ba chênh trung bình, tương quan trong nhóm, độ nhạy có bootstrap và tổng hợp phát hiện. Phần 10 trả lời trực tiếp RQ1/RQ2, nêu cỡ mẫu, bằng chứng, giới hạn và việc chuyển sang dự báo.
 
-## 03 · Dự báo thử nghiệm
+## 03 · Đánh giá một cấu hình Random Forest
+
+[Notebook dự đoán](../notebooks/03_Du_doan_gia.ipynb) rà vai trò của 25 cột, độ phủ các mức phân loại, thiếu km theo dòng và sai số theo khoảng giá. Mô hình dùng tám đặc trưng, 400 cây và tối thiểu hai tin mỗi lá. Trung vị km và nhóm hiếm được học lại trong từng phần huấn luyện. Năm phần chia đã lưu giữ các bản ghi trùng toàn bộ đầu vào trong cùng nhóm.
+
+Kết quả, dấu vết mã hóa, dự đoán OOF và hash đầu vào nằm trong [`outputs/model/random_forest`](../outputs/model/random_forest). Notebook 02 tính lại MAE, RMSE và R² từ các dự đoán này. Lần chạy hiện tại đo hiệu quả của cả pipeline trên cùng nguồn dữ liệu. Đo riêng đóng góp của km hoặc hiệu quả trên nguồn mới sẽ cần thí nghiệm riêng.
+
+### Kết quả lịch sử của thiết kế nhiều mô hình
 
 Bảy mô hình dùng chung 5 phần GroupKFold theo tổ hợp 8 đầu vào. Mỗi dự đoán được tạo ở lượt mà tin đó nằm ngoài tập huấn luyện. Việc gộp đặc trưng trùng nhau chưa loại trừ hoàn toàn các tin đăng lại. Lần chạy hiện tại lưu bộ chia theo từng dòng trong `03_phan_chia.csv` và phiên bản thư viện trong `03_moi_truong.csv` để đối chiếu tái lập.
 

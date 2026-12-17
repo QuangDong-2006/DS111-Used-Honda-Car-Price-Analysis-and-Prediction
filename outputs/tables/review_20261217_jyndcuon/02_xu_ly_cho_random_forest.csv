@@ -1,0 +1,6 @@
+﻿phat_hien,bang_chung,quyet_dinh_de_xuat,cach_kiem_chung
+Thiếu km,35/649 tin,Giữ cờ và học trung vị km trong phần huấn luyện,Đối chiếu trung vị và sai số theo cờ thiếu
+Tuổi và năm,649/649 tin thỏa tuổi = 2026 − năm,Dùng tuổi làm biến duy nhất biểu diễn đời xe,Kiểm tra danh sách X chỉ có xe_age
+Nhãn hiếm và mức mới,6 mức dưới 5 tin trên 5 cột,Học one-hot và nhóm hiếm trong phần huấn luyện,Báo số mức hiếm và mức mới trong từng phần
+Đơn vị và rò rỉ giá,"price là triệu đồng, log_price và cờ bất thường giá dùng thông tin mục tiêu","Giữ giá gốc theo triệu đồng làm y, loại biến dẫn xuất từ giá khỏi X",Tính lại MAE và RMSE từ dự đoán OOF
+Tin lặp và điểm có cờ,17 tin có ít nhất một cờ rà soát,"Giữ các tin có cờ, không tách nhóm trùng đầu vào sang hai phần","Báo sai số theo khoảng giá, dòng xe và cờ"

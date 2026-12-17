@@ -1,0 +1,11 @@
+﻿buoc,thao_tac,bang_chung,phat_hien,quyet_dinh
+01 Phạm vi,Đối chiếu điều kiện xe cũ và luồng mẫu,"717 bản ghi đầu vào, 649 tin trong mẫu chính",Mẫu mô tả các tin rao xe Honda cũ trong tệp,Dùng mẫu xe cũ; xác minh nguồn và ngày thu thập trước khi suy rộng
+02 Chất lượng,So tỷ lệ thiếu km toàn mẫu và theo dòng,35/649 tin thiếu km; BR-V 5/25,Phân tích chỉ có km làm thay đổi độ bao phủ theo dòng,Giữ tin thiếu km cho mô tả giá; thử cờ thiếu và điền km trong từng tập huấn luyện
+03 Thống kê mô tả,Tính trung vị và khoảng tứ phân vị,Giá trung vị 470; Q1–Q3 319–630 triệu đồng,Một nửa số tin nằm giữa hai mốc tứ phân vị,Trình bày giá điển hình bằng trung vị và kèm IQR
+04 Đơn biến,Đếm tin theo dòng và rà các mốc km,Ba dòng lớn 505/649 tin; 525/614 giá trị km là bội số 1.000,Mẫu tập trung vào vài dòng; số km tập trung ở các mốc tròn,Ghi cỡ mẫu và đánh giá sai số theo dòng; tránh diễn giải chênh lệch km quá nhỏ
+05 Mục tiêu,So độ lệch của giá và log giá,"Skew giá 0,614; log -0,276",Log làm giảm độ lệch tuyệt đối trên mẫu hiện có,Thử riêng log mục tiêu; so MAE sau khi quy đổi về triệu đồng
+06 Hai biến,"Tính Spearman cho giá, tuổi và km","Tuổi–giá -0,710; km–giá -0,457",Tuổi và km cùng liên hệ với giá trong mẫu gộp,"Dùng dòng và tuổi trong mô hình, kiểm tra km trong cùng dòng và năm"
+07 Đa biến,Chuẩn hóa giá người bán; tính Spearman trong nhóm dòng × năm,"Δ người bán -3,65 triệu trên 398 tin; km có 26/34 nhóm rho âm",Chiều chênh lệch người bán còn bất định; liên hệ km khác nhau giữa các nhóm,Chưa đặt mức cộng giá người bán; thử thêm km cùng cờ thiếu trên bộ chia chung
+08 Độ nhạy,Tạm tách tin có cờ và lần lượt tách từng dòng trong RQ1,17 tin có cờ; 5 kịch bản tạm tách dòng,Ước lượng điểm phụ thuộc vào mẫu; cờ hỗ trợ đối chiếu tin gốc,Giữ tin có cờ trong mẫu chính và trình bày phạm vi của từng kịch bản
+09 Đặc trưng,Kiểm tra tám đầu vào Random Forest,"Tuổi, km và cờ thiếu cùng năm biến phân loại",Các phần huấn luyện có phân bố nhãn riêng,"Học điền khuyết và mã hóa trên phần huấn luyện, giữ biến dẫn xuất từ giá ngoài X"
+10 Kết luận,Đối chiếu phạm vi mô tả và bằng chứng 03,649 tin mô tả; 398 tin RQ1; đủ bằng chứng 03 đã lưu,Độ phủ khác nhau theo câu hỏi; giá trị dự báo cần đối chiếu ngoài mẫu,Xác minh nguồn tin và kiểm tra mô hình trên dữ liệu độc lập trước khi suy rộng

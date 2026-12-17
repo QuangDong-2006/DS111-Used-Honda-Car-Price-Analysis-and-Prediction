@@ -2,6 +2,6 @@
 Khác biệt thô bị ảnh hưởng cơ cấu,"TB toàn mẫu 61,13; TB mẫu ghép 11,72; Δ -3,65 triệu",649 và 398 tin,6–7,Nhóm so sánh không phủ hết dòng/năm,Giữ so cùng cơ cấu; không trộn trung bình và trung vị
 Bất định RQ1,"Khoảng 95% [-12,90;4,97] triệu",26 nhóm/398 tin,7.1,Có điều kiện; tin đăng lại có thể làm khoảng hẹp,Xác minh nguồn và chất lượng tin
 Thiếu km làm đổi phạm vi,35 tin không dùng cho liên hệ km,614/649 tin,2,Chưa biết cơ chế thiếu,Giữ cờ và fit điền thiếu trong train
-Km sau xét dòng và năm,"26 nhóm âm, 8 dương; trung vị rho -0,312",34 nhóm/474 tin,7.2,"Nhóm nhỏ, chưa kiểm soát tình trạng/phiên bản",Đánh giá M4–M5 trên cùng folds
+Km sau xét dòng và năm,"26 nhóm âm, 8 dương; trung vị rho -0,312",34 nhóm/474 tin,7.2,"Nhóm nhỏ, chưa kiểm soát tình trạng/phiên bản",Đo sai số theo cờ thiếu km trên cùng bộ chia
 Độ nhạy với cờ,"Δ -3,65 → -4,24 triệu; có CI riêng",649 → 632 tin,8,Nhóm và trọng số thay đổi,"Giữ mẫu chính, đối chiếu tin gốc"
-Giá trị dự báo bổ sung,Chưa xác minh đầu ra03,"649 tin, 5 phần nếu bằng chứng03 đạt",9,Đã khám phá toàn bộ mẫu; chỉ có dự đoán winner để kiểm tra lại,Đánh giá độc lập/nested CV nếu tinh chỉnh
+Sai số của pipeline Random Forest,"MAE OOF 31,40 triệu, RMSE 45,61 triệu, R² 0,950 trên kaggle","649 tin, 5 phần nếu bộ chia khớp",9,"Cùng nguồn đã được EDA, chưa có tập độc lập theo thời gian","Rà sai số theo dòng, km thiếu và khoảng giá"

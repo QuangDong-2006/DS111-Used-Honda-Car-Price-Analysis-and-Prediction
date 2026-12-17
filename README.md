@@ -7,11 +7,11 @@
 1. **RQ1 · Loại người bán** — Khi so sánh cùng dòng xe và năm sản xuất, giá rao tại cửa hàng có cao hơn giá rao của cá nhân không?
 2. **RQ2 · Giá trị dự báo của thông tin bổ sung** — Khi đã biết dòng và tuổi xe, thêm số km, sau đó thêm các thuộc tính khác, giúp giảm sai số dự đoán bao nhiêu triệu đồng mỗi tin?
 
-**Hiện có** [01_Xu_ly_du_lieu.ipynb](notebooks/01_Xu_ly_du_lieu.ipynb) và [02_EDA.ipynb](notebooks/02_EDA.ipynb). Cả hai đã có đầu ra chạy đầy đủ. Một phần nội dung dự kiến cho 03 và 04 đang nằm trong 02. Các tệp `03_*` trong `outputs/` thuộc thử nghiệm dự báo cũ. Mã notebook tương ứng hiện không có trong [notebooks/](notebooks/), nên kết quả dự báo vẫn cần được tái lập.
+**Đã chạy:** [01 xử lý dữ liệu](notebooks/01_Xu_ly_du_lieu.ipynb), [02 EDA](notebooks/02_EDA.ipynb) và [03 dự đoán giá](notebooks/03_Du_doan_gia.ipynb). Một cấu hình Random Forest đã hoàn tất đánh giá trên Kaggle CPU. [Kết quả train và test](docs/KET_QUA_TRAIN_TEST.md) ghi chỉ số từng phần, kết quả gộp và thử nghiệm bỏ cột. Các tệp `03_*` của thử nghiệm cũ được giữ để đối chiếu.
 
 ## Đề xuất tổ chức lại thành 8 notebook
 
-Giữ tên 01 và 02 để các liên kết hiện có tiếp tục dùng được. Các tên từ 03 đến 08 là **kế hoạch triển khai**. Mỗi notebook có một câu hỏi chính, đầu vào xác định và kết quả có thể kiểm tra riêng.
+Giữ tên 01 và 02 để các liên kết hiện có tiếp tục dùng được. Các tên từ 03 đến 08 trong bảng dưới là **kế hoạch tách notebook**. Bản đang chạy dùng `03_Du_doan_gia.ipynb` cho dự báo. Mỗi notebook có một câu hỏi chính, đầu vào xác định và kết quả có thể kiểm tra riêng.
 
 | Notebook | Câu hỏi và công việc chính | Đầu ra cần kiểm tra |
 |---|---|---|
@@ -49,7 +49,7 @@ Cách chia này bám theo Bài 01 về quy trình phân tích, Bài 02 về xử
 - **Ngăn rò rỉ dữ liệu.** Dự đoán `price` theo triệu đồng. Loại giá gốc, log giá, cờ dựa trên giá, mã dòng và `km_trong_tep` khỏi đầu vào. Chỉ học cách điền thiếu, mã hóa và chuẩn hóa trên phần huấn luyện của từng lượt.
 - **Giới hạn kết luận.** Toàn mẫu đã được khám phá trong EDA. Đánh giá chéo cùng nguồn chưa chứng minh mô hình dự đoán tốt ở thời điểm khác. Nếu tinh chỉnh mô hình, cần tách bước chọn cấu hình khỏi bước đánh giá cuối.
 
-## Chạy hai notebook hiện có
+## Chạy quy trình hiện tại
 
 Mở PowerShell tại thư mục chứa README. Nếu đã có môi trường `.venv` phù hợp, bỏ qua bước tạo môi trường.
 
@@ -59,15 +59,16 @@ py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe -m jupyterlab
 ```
 
-Trên macOS hoặc Linux, tạo môi trường bằng `python3.12 -m venv .venv` và dùng `.venv/bin/python`. Trong JupyterLab, chọn kernel của dự án rồi dùng **Restart Kernel and Run All Cells** lần lượt cho 01 và 02.
+Trên macOS hoặc Linux, tạo môi trường bằng `python3.12 -m venv .venv` và dùng `.venv/bin/python`. Trong JupyterLab, chọn kernel của dự án rồi dùng **Restart Kernel and Run All Cells** cho 01, 03 rồi 02. Chạy 03 trước 02 để phần EDA có thể đối chiếu dự đoán đã lưu.
 
 - **01** đọc [dữ liệu đầu vào](data/raw/data_clean.csv) đã qua tiền xử lý trước khi bàn giao. Notebook đối chiếu với bản xử lý có sẵn và ghi bản kiểm tra `01_Honda_xe_cu.csv` vào thư mục bảng của lần chạy.
 - **02** đọc [dữ liệu xử lý dùng chung](data/processed/Honda_xe_cu.csv), dùng thêm đầu vào ban đầu để kiểm tra dòng trùng và độ nhạy. Nếu chỉ có các bảng dự báo cũ, xem [trạng thái kiểm chứng](outputs/tables/review_20261217_jyndcuon/02_kiem_chung_ket_qua_03.csv) trước khi diễn giải.
+- **03** đọc dữ liệu xử lý dùng chung và `outputs/tables/03_phan_chia.csv`. Notebook học cách điền km và mã hóa riêng theo phần huấn luyện, rồi ghi chỉ số train/test và các dự đoán OOF vào `outputs/model/random_forest/local`. Trên Kaggle CPU, gắn hai CSV vào cùng một dataset riêng tư. Notebook đọc chúng trong `/kaggle/input` và ghi kết quả vào `/kaggle/working/ds111_random_forest`.
 - **Nơi lưu kết quả** được đặt bằng `RUN_NAME` trong Configuration của cả hai notebook. Xem [bảng CSV](outputs/tables/review_20261217_jyndcuon/) và [hình PNG](outputs/figures/review_20261217_jyndcuon/) của lần chạy đã lưu. Để giữ kết quả cũ, chọn cùng một tên thư mục mới ở cả hai notebook trước khi chạy lại.
 
 ## Quy ước khi chuyển sang cấu trúc mới
 
 - Theo [AGENTS.md](AGENTS.md), mỗi notebook cần chạy được trên kernel mới từ tệp đầu vào đã nêu. Kết thúc bằng phần tổng kết việc đã làm, lý do, bằng chứng, giới hạn và đầu ra cho bước sau.
 - Dùng [từ điển 25 cột](docs/TU_DIEN.md) để đối chiếu đơn vị và ý nghĩa biến. Mốc tính tuổi 2026 chưa xác nhận năm thu thập. Nguồn tin, thời điểm thu thập và ý nghĩa một số cờ vẫn cần xác minh.
-- Lưu kết quả mới trong thư mục riêng theo lần chạy để tránh nhầm `03_*` của phân tích người bán với `03_*` của dự báo cũ. [Tóm tắt cũ](docs/TOM_TAT.md) ghi lại các thử nghiệm trước đây.
-- [scripts/check_project.py](scripts/check_project.py) vẫn yêu cầu `03_Du_doan_gia.ipynb` và đọc các bảng ở cấu trúc cũ. Khi triển khai, cập nhật script theo từng bước để kiểm tra đúng notebook, đúng thư mục kết quả và các mốc tái lập trước khi dùng để xác nhận toàn dự án.
+- Lưu kết quả mới trong thư mục riêng theo lần chạy để tránh nhầm `03_*` của phân tích người bán với `03_*` của dự báo cũ. [Tóm tắt dự án](docs/TOM_TAT.md) ghi quy trình hiện tại và các thử nghiệm lịch sử.
+- Sau khi chạy 03, dùng `python scripts/check_project.py` để đối chiếu dữ liệu, bộ chia, trung vị km và các chỉ số tính lại từ dự đoán OOF. Các tệp dự đoán theo từng tin được tạo khi chạy notebook.

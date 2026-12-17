@@ -98,6 +98,44 @@ for part in range(1, 6):
     validation = allocation.phan_kiem_tra.eq(part)
     dummy_pred[validation] = d.loc[~validation, 'price'].median()
 assert np.isclose(np.abs(d.price - dummy_pred).mean(), scores.loc[scores['Mô hình'].eq('M0 · Trung vị'), 'MAE'].iloc[0])
+
+# Các bảng 03_* ở trên là kết quả lịch sử. Đối chiếu riêng lần chạy một Random Forest.
+run_root = ROOT / 'outputs/model/random_forest'
+runs = [path for path in [run_root / 'kaggle', run_root / 'local'] if (path / 'chi_so.json').is_file()]
+assert runs, 'Chưa có lần chạy Random Forest: chạy notebook 03 trước khi kiểm tra toàn dự án'
+data_file = ROOT / 'data/processed/Honda_xe_cu.csv'
+split_file = tables / '03_phan_chia.csv'
+hashes = {file.name: hashlib.sha256(file.read_bytes().replace(b'\r\n', b'\n')).hexdigest()
+          for file in [data_file, split_file]}
+for run in runs:
+    metrics = json.loads((run / 'chi_so.json').read_text(encoding='utf-8'))
+    oof = pd.read_csv(run / 'du_doan_oof.csv')
+    fold_metrics = pd.read_csv(run / 'chi_so_theo_phan.csv')
+    preprocess = pd.read_csv(run / 'tien_xu_ly_theo_phan.csv')
+    features = ['xe_age', 'km_10k', 'km_thieu', 'model', 'variant', 'fuel_type', 'region', 'seller_type']
+    assert metrics['sha256'] == hashes and metrics['features'] == features
+    assert metrics['runtime'] == run.name and metrics['model'] == 'RandomForestRegressor'
+    assert metrics['n'] == 649 and metrics['folds'] == 5 and metrics['price_unit'] == 'million VND'
+    assert oof.dong_csv.equals(d.dong_csv) and oof.phan_kiem_tra.equals(allocation.phan_kiem_tra)
+    assert np.allclose(oof.price, d.price) and np.isfinite(oof.du_doan_trieu).all()
+    residual = oof.du_doan_trieu - d.price
+    assert np.allclose(residual, oof.sai_so_co_dau)
+    assert np.allclose(residual.abs(), oof.sai_so_tuyet_doi)
+    assert np.isclose(metrics['mae'], residual.abs().mean())
+    assert np.isclose(metrics['rmse'], np.sqrt(residual.pow(2).mean()))
+    assert np.isclose(metrics['r2'], 1 - residual.pow(2).sum() / (d.price - d.price.mean()).pow(2).sum())
+    assert fold_metrics.n.tolist() == [130, 130, 130, 130, 129]
+    assert np.isclose(metrics['mae'], fold_metrics.n.dot(fold_metrics.mae) / len(d))
+    if 'mae_train_mean_across_folds' in metrics:
+        assert (fold_metrics.n_train + fold_metrics.n).eq(len(d)).all()
+        for metric in ('mae', 'rmse', 'r2'):
+            assert np.isclose(metrics[f'{metric}_train_mean_across_folds'], fold_metrics[f'{metric}_train'].mean())
+    for row in preprocess.itertuples(index=False):
+        eval_mask = allocation.phan_kiem_tra.eq(row.phan)
+        assert row.n_eval == eval_mask.sum() and row.n_train == (~eval_mask).sum()
+        assert row.thieu_km_eval == d.loc[eval_mask, 'km_thieu'].sum()
+        assert row.trung_nhom_train_eval == 0
+        assert np.isclose(row.km_dien_trung_vi_train, d.loc[~eval_mask, 'km_driven'].median())
 for stem in ('01_Xu_ly_du_lieu','02_EDA','03_Du_doan_gia'):
     nb = json.loads((ROOT / 'notebooks' / (stem+'.ipynb')).read_text(encoding='utf-8'))
     assert nb['nbformat'] == 4 and len({c['id'] for c in nb['cells']}) == len(nb['cells'])
@@ -112,4 +150,4 @@ for stem in ('01_Xu_ly_du_lieu','02_EDA','03_Du_doan_gia'):
         if cell['cell_type'] == 'code':
             compile(''.join(cell['source']), stem, 'exec')
             assert not any(o['output_type']=='error' for o in cell['outputs'])
-print('OK | 717 -> 649 | 614 có km | 398 tin so sánh | nhật ký 12 quyết định | 5 kịch bản | 7 mô hình | 3 notebook')
+print('OK | 717 -> 649 | 614 có km | 398 tin so sánh | Random Forest OOF 5 phần | 3 notebook')
