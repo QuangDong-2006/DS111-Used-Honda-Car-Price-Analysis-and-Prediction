@@ -1,0 +1,26 @@
+bien,vai_tro,n_thieu,n_khong_ro,so_muc,muc_pho_bien_pct,so_muc_duoi_5_tin,ly_do_va_xu_ly
+dong_csv,Ngoài đầu vào,0,0,649,,,Khóa truy vết và nối phần chia
+price_vnd,Ngoài đầu vào,0,0,261,,,"Bản giá gốc, tiết lộ mục tiêu"
+log_price,Ngoài đầu vào,0,0,257,,,"Dẫn xuất từ giá, tiết lộ mục tiêu"
+model,Đầu vào,0,0,10,26.964560862865948,1.0,"Mã hóa one-hot, gộp mức hiếm trong phần huấn luyện"
+variant,Đầu vào,0,226,15,34.82280431432974,5.0,"Mã hóa one-hot, gộp mức hiếm trong phần huấn luyện"
+year,Ngoài đầu vào,0,0,22,,,Trùng thông tin với xe_age theo mốc cố định
+xe_age,Đầu vào,0,0,22,,,"Giữ tuổi theo mốc 2026, không dùng thêm năm sản xuất"
+km_driven,Ngoài đầu vào,35,0,221,,,Trùng nội dung với km_10k
+km_thieu,Đầu vào,0,0,2,,,Giữ trạng thái thiếu km trước khi điền
+gearbox,Ngoài đầu vào,0,0,3,98.15100154083206,0.0,Ngoài cấu hình tám biến
+fuel_type,Đầu vào,0,0,2,98.45916795069337,0.0,"Mã hóa one-hot, gộp mức hiếm trong phần huấn luyện"
+origin,Ngoài đầu vào,0,236,9,36.36363636363637,2.0,Ngoài cấu hình tám biến
+body_type,Ngoài đầu vào,0,0,4,53.00462249614792,0.0,Ngoài cấu hình tám biến
+seats,Ngoài đầu vào,0,0,3,77.34976887519261,1.0,Ngoài cấu hình tám biến
+color,Ngoài đầu vào,0,32,11,36.97996918335902,1.0,Ngoài cấu hình tám biến
+condition,Ngoài đầu vào,0,0,1,100.0,0.0,"Dùng chọn mẫu, chỉ còn một mức sau lọc"
+co_dang_kiem,Ngoài đầu vào,0,0,2,,,Ý nghĩa nguồn chưa xác minh
+region,Đầu vào,0,0,9,45.60862865947612,0.0,"Mã hóa one-hot, gộp mức hiếm trong phần huấn luyện"
+seller_type,Đầu vào,0,0,2,63.7904468412943,0.0,"Mã hóa one-hot, gộp mức hiếm trong phần huấn luyện"
+km_trong_tep,Ngoài đầu vào,0,0,229,,,"Đối chiếu dữ liệu nguồn, có thể chứa km của tin báo thiếu"
+price,Mục tiêu,0,0,261,,,"Mục tiêu, đơn vị triệu đồng"
+km_10k,Đầu vào,35,0,221,,,Điền trung vị trong phần huấn luyện
+gia_bat_thuong,Ngoài đầu vào,0,0,2,,,"Cờ hình thành từ giá, tiết lộ mục tiêu"
+km_bat_thuong,Ngoài đầu vào,0,0,2,,,Cờ hỗ trợ rà soát
+cho_ngoi_hiem,Ngoài đầu vào,0,0,2,,,Cờ hỗ trợ rà soát

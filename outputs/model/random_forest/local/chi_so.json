@@ -1,0 +1,44 @@
+{
+  "n": 649,
+  "mae": 31.399271203160694,
+  "rmse": 45.60645619675797,
+  "median_ae": 23.047672619047148,
+  "bias": -0.11726299429176572,
+  "r2": 0.9501361252626335,
+  "mae_sd_across_folds": 2.1308348289894923,
+  "mae_train_mean_across_folds": 16.91007428444085,
+  "rmse_train_mean_across_folds": 25.210525436850403,
+  "r2_train_mean_across_folds": 0.9847021190734576,
+  "model": "RandomForestRegressor",
+  "runtime": "local",
+  "folds": 5,
+  "price_unit": "million VND",
+  "features": [
+    "xe_age",
+    "km_10k",
+    "km_thieu",
+    "model",
+    "variant",
+    "fuel_type",
+    "region",
+    "seller_type"
+  ],
+  "hyperparameters": {
+    "n_estimators": 400,
+    "min_samples_leaf": 2,
+    "random_state": 111,
+    "n_jobs": -1,
+    "onehot_min_frequency": 5
+  },
+  "sha256": {
+    "Honda_xe_cu.csv": "1bf4f448eb6079fa600304427abbbe5131c0df6bacfba7f5e10d2b1fb4a3319a",
+    "03_phan_chia.csv": "7a24277b548f1d66e639a17be66366d9ec4feea596e8a42844e6dd54d69d17e3"
+  },
+  "environment": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}

@@ -1,0 +1,6 @@
+phan,n_train,n_eval,thieu_km_train,thieu_km_eval,km_dien_trung_vi_train,cot_sau_ma_hoa,trung_nhom_train_eval
+1,519,130,27,8,68591.5,37,0
+2,519,130,27,8,65500.0,37,0
+3,519,130,27,8,67000.0,37,0
+4,519,130,28,7,67000.0,36,0
+5,520,129,31,4,63000.0,37,0
